@@ -67,7 +67,7 @@ CLOSE = dict(
         'Experts surveyed by the Forecasting Research Institute, with the gap at 9 points on Epoch AI\'s index in January 2026: "The median expert expects this gap to narrow to five points by the end of 2030 and to zero by the end of 2040" {{k46}}.',
     ],
     con=[
-        'By this project\'s two recounts the lag on Epoch AI\'s index has averaged 7.0 months since September 2023, between 1.1 and 14.8, and is 7.1 today {{s39}}, as on the Institute for AI Policy and Strategy\'s tracker {{c03}}; on LMArena\'s leaderboard it reached 9.5 months on Nov 22, 2026, its highest {{s17}}. The lag charts under the map\'s links 2 and 3 show it over time.',
+        'By this project\'s two recounts the lag on Epoch AI\'s index has averaged 7.0 months since September 2023, between 1.1 and 14.8, and is 7.1 today {{s39}}, as on the Institute for AI Policy and Strategy\'s tracker {{c03}}; on LMArena\'s leaderboard, ranked by people\'s votes between two models\' answers {{zc03}}, it reached 9.5 months on Nov 22, 2026, its highest {{s17}}. The lag charts under the map\'s links 2 and 3 show it over time.',
         'On the four yardsticks this project recounted, none shows a lag of years, and none shows China level for long: DeepSeek\'s R1 '
         'led LMArena\'s leaderboard for about five weeks in 2025 {{s17}}.',
         'These lags compare released models. METR, given four American labs\' internal models, estimated for early 2026 "that the '
@@ -76,11 +76,11 @@ CLOSE = dict(
         'released about 8 months before it, where DeepSeek\'s own figures put it about 2 months behind {{c13}}.',
         'Since DeepSeek\'s R1 came out on Jan 20, 2025, the day of the lowest lag on Epoch AI\'s index by this page\'s rule, both series have widened. In '
         'this page\'s straight-line fits to the two recounts, the lag on Epoch AI\'s index has grown by 0.4 to 3.1 months a year since '
-        'then by each of six ways of dating a match, and moved neither way since January 2026 (from −2.1 to +2.0 a year) {{s39}}; on '
+        'then by each of six ways of deciding when an American model first matched China\'s best, and moved neither way since January 2026 (from −2.1 to +2.0 a year) {{s39}}; on '
         'LMArena\'s it has grown by 4.7 to 7.7 a year by each of three, and by 3.9 to 5.6 in 2026 {{s17}}. Fitted from January 2024, '
         'so taking in the high of June 2024, the lag on Epoch AI\'s index narrows instead, by 0.5 to 2.5 months a year {{s39}}: the direction '
         'turns on where the fit starts.',
-        'One tracker, the Frontier Clock, finds that, "while noisy, the US-China gap has grown by around 2.4 months per year", though it "looks roughly flat from January 2026 onwards", and notes that a month behind today is a bigger gap in capability than a month behind a year ago {{c12}}. No Chinese model has yet matched Anthropic\'s release of June 9, 2026 on the Institute for AI Policy and Strategy\'s statistical test {{i80}}, though on Epoch AI\'s index China\'s best scores within that model\'s range {{h44}} and at or above 19 of the 34 American models released after June 9 that the file scores {{am14}}.',
+        'One tracker, the Frontier Clock, finds that, "while noisy, the US-China gap has grown by around 2.4 months per year", with a range from narrowing by 2.0 to widening by 3.3 a year that counts only the uncertainty from the choice of benchmarks, and none that narrows once its most uncertain months are left out; it "looks roughly flat from January 2026 onwards", and it notes that a month behind today is a bigger gap in capability than a month behind a year ago {{c12}}. No Chinese model has yet matched Anthropic\'s release of June 9, 2026 on the Institute for AI Policy and Strategy\'s statistical test {{i80}}, though on Epoch AI\'s index China\'s best, Moonshot\'s Kimi K3.1 Pro, scores within that model\'s range {{h44}} and at or above 19 of the 34 American models released after June 9 that the file scores {{am14}}; two outside audits question its scores on single benchmarks {{i49 i50}}.',
     ],
     open=['How many of those months the controls bought is not measured: the models China would have built without them "can\'t be observed directly", writes Erich Grunewald of the Institute for AI Policy and Strategy {{c71}}. Anthropic asserts that without the controls China "would have had all the ingredients to develop AI at par or superior to America\'s" {{zs401}}; no study found ties a change in the lag to a control.'],
 )
@@ -92,7 +92,7 @@ ARRIVES = dict(
     quote='"In this post, we present two scenarios for what the world might look like in 2028, when we expect transformative AI systems to have arrived." {{e03}}',
     by="Anthropic, May 14, 2026",
     status="A forecast, not yet due",
-    note="By the measures cited below, AI leads parts of AI research, none of it fully autonomously; no disclosed system yet sustains open-ended research over weeks.",
+    note="By the measures cited below, AI leads parts of AI research, none of it fully autonomously; no disclosed system yet sustains open-ended research over weeks. The company's earliest date for it, late 2026, has come.",
     own=[
         'The same paper: "we\'re entering a period of great acceleration in AI capabilities"; the "country of geniuses in a data center", "the level of intelligence we associate with transformative AI", "may be close at hand"; "This acceleration makes policy action more urgent" {{e03}}.',
         'Its chief executive defines the system in the essays the paper points to: a model "smarter than a Nobel Prize winner across most relevant fields" that "can be given tasks that take hours, days, or weeks to complete, and then goes off and does those tasks autonomously" {{am15}}. Measured today, part of the second half is here: METR estimates '
@@ -103,11 +103,11 @@ ARRIVES = dict(
         'graded by the original papers\' authors "as unambiguous rejects" {{g49}}.',
         'What a lead would mean then, in his words of June 2026: a nation with such AI facing one without it, "or even facing one that is behind in AI by 3 years", "could be the equivalent of an army of World War II Marines facing an army of medieval swordsmen" {{am16}}.',
         'Its effect, once it comes, has limits by his account: a country of geniuses would still hit physical and practical limits; "Intelligence may be very powerful, but it isn\'t magic fairy dust". Of the opposite view, that better-than-human intelligence will add very little, he writes: "This seems equally implausible to me" {{am19}}.',
-        'The dates given by the company: "as soon as late 2026 or 2027" (to the White House, March 2025) {{am17}}; "the 2026-2027 window" (its head of policy to Congress, September 2025) {{e14}}; arrived by 2028 (this paper, May 2026) {{e03}}. By its chief executive, on his own site: "as early as 2026, though there are also ways it could take much longer" (October 2024) {{am18}}; "most likely to happen in 2026-2027" (January 2025) {{e06}}; in January 2026, citing his essay of 2024, "as little as 1–2 years away, although it could also be considerably further out", and of AI building AI, "may be only 1–2 years away from a point where the current generation of AI autonomously builds the next" {{am15}}; and in September 2026, not a date of arrival but the span over which the measures he urges would widen America\'s lead, "the next 3–5 years — the window when AI becomes geopolitically most important" {{e07}}.',
+        'The dates given by the company: "as soon as late 2026 or 2027" (to the White House, March 2025) {{am17}}; "the 2026-2027 window" (its head of policy to Congress, September 2025) {{e14}}; arrived by 2028 (this paper, May 2026) {{e03}}. By its chief executive, on his own site: "as early as 2026, though there are also ways it could take much longer" (October 2024) {{am18}}; "most likely to happen in 2026-2027" (January 2025) {{e06}}; in January 2026, citing his essay of 2024, "as little as 1–2 years away, although it could also be considerably further out", and of AI building AI, "may be only 1–2 years away from a point where the current generation of AI autonomously builds the next" {{am15}}; in June 2026, "If these scaling laws continue for only a year or two longer, we are likely to get what I\'ve called Powerful AI", which he also calls "a country of geniuses in a datacenter" {{am21}}; and in September 2026, not a date of arrival but the span over which the measures he urges would widen America\'s lead, "the next 3–5 years — the window when AI becomes geopolitically most important" {{e07}}.',
     ],
     pro=[
         'METR, Nov 20, 2026: on its own task suites, the length of task that AI completes half the time doubles about every 3.6 months; extrapolated naively, it reaches 200 hours, the longest its tasks measure, in July 2027 {{g18}}. "We think that current public evidence is insufficient to rule out drastic AI R&D acceleration in the next couple of years" {{g19}}.',
-        'Epoch AI, April 2026: three of four measures of capability show strong evidence that progress has sped up "relative to a global linear trend fit to data from 2023 onward", seemingly with the reasoning models of 2024; the three are concentrated in programming and mathematics {{g64}}.',
+        'Epoch AI, April 2026: three of four measures of capability show strong evidence that progress has sped up "relative to a global linear trend fit to data from 2023 onward", seemingly with the reasoning models of 2024; "The three metrics where we find acceleration are concentrated in programming and mathematics" {{g64}}.',
         'The Forecasting Research Institute, November 2026: "On a simple extrapolation of current trends, mostly using company-reported metrics, AI could take over most AI R&D tasks by 2027–2028" {{k50}}. Its forecasts of a "fast year" (a rise of 30 points in any twelve months on Epoch AI\'s index; the largest so far is about 23 {{g43 g44}}) by the end of 2027 run from 10% to about 36%, by method and edition, all under even odds; the 36% comes from an ensemble of AI models {{k50}}, and it calls such forecasts "mainly illustrative" {{g77 g46}}.',
         'Daniel Kokotajlo of the AI Futures Project, Nov 10, 2026, moved his median for a superhuman AI researcher from December 2028 to May 2027 {{g67}}.',
     ],
@@ -120,7 +120,7 @@ ARRIVES = dict(
     open=[
         'Ben Buchanan, who worked on the controls of 2022: with "no possibility of powerful AI systems" he would "still say yes unambiguously" to controlling the chips {{m09}}, though had it been up to him he "would have been more aggressive, faster", because of how much he thought AI would matter {{m10}}.',
         'Saif Khan, who worked on them at the National Security Council and the Commerce Department by the interviewer\'s account: the companies "plausibly could succeed in substantially automating a big portion of their AI research in the next couple of years", but of the argument that "all the key policy decisions have to be made by then" he says "I don\'t know if I fully agree with that": "A lot of the big decisions we\'re going to make will span the next five to ten years" {{vb45}}.',
-        'A case for haste that needs neither premise: controls work only while China cannot make or get what is denied, and in 2020, before he entered government, Buchanan wrote that "the window for using such controls against China is likely beginning to close" {{m11}}.',
+        'A case for haste that needs neither premise: controls work only while China cannot make or get what is denied, and in 2020, before he entered government, Buchanan wrote that "the window for using such controls against China is likely beginning to close" {{m11}}. It is a case for acting early that also says the effect will not last.',
     ],
 )
 PREMISES = [CLOSE, ARRIVES]
@@ -139,7 +139,7 @@ LINKS = [
              'May 14, 2026: "With the supply of compute expanding rapidly, and with AI being used increasingly to augment the training of new AI models, we\'re entering a period of great acceleration in AI capabilities" {{e01}}.',
              'Dario Amodei, September 2026: "since roughly this summer, AI has been advancing drastically faster, driven primarily by AI\'s growing ability to build the next generation of AI" {{e07}}.',
              'Its filing with the securities regulator, Nov 10, 2026: "our use of AI systems has already been accelerating our research and development" {{l32}}. It judged its own threshold met "based on what we expect from future models and our overall rate of progress, rather than on what we have observed from current models" {{l31}}.',
-             'Its own fit, Nov 9, 2026: about 1.88 times its earlier rate, "nominally below the 2x threshold set in our RSP", an estimate that "varies considerably depending on which benchmarks and model snapshots are included in the fit" {{g33}}. Of 100 refits, a one-time jump fits better than a change of slope in none with all its models, in 16 without an unreleased research model and in 63 without that model and Mythos 5.2 {{g35}}; in its card for an earlier model it fit better in 99 {{l25}}.',
+             'Its own fit, Nov 9, 2026: about 1.88 times its earlier rate, "nominally below the 2x threshold set in our RSP" (its Responsible Scaling Policy), an estimate that "varies considerably depending on which benchmarks and model snapshots are included in the fit" {{g33}}. Of 100 refits, a one-time jump fits better than a change of slope in none with all its models, in 16 without an unreleased research model and in 63 without that model and Mythos 5.2 {{g35}}; in its card for an earlier model it fit better in 99 {{l25}}. In the same release it says that "during the model’s training, we took steps to limit advances in the specific research capabilities that could most directly accelerate AI development" {{i71}}.',
          ],
          pro=[
              "METR, an outside evaluator given inside access, judged on Nov 5, 2026 that as of October Anthropic was likely improving its models on well-specified tasks at about twice its rate of March 2024 to October 2025, and would not be surprised by 1.3 or 3 times {{g01}}. It guesses that AI caused about 80% of the October speed-up {{g05}}.",
@@ -160,7 +160,9 @@ LINKS = [
          ),
     dict(n=2, claim="The speed-up needs computing China lacks",
          firm='as fact',
-         quote='"Algorithmic improvements are both a function and a multiplier of compute, not a substitute for it" {{h62}}',
+         # Nov 30, a reader's finding: the sentence alone states the dependence on computing, not that China lacks it; the sentence
+         # before it in the same passage (l.72) states the lack, so the card quotes both, in the paper's order
+         quote='"While PRC labs are innovating, these innovations are so far not sufficient to overcome their compute deficit. Algorithmic improvements are both a function and a multiplier of compute, not a substitute for it" {{h62}}',
          by="Anthropic, May 14, 2026",
          status="Roughly, for the level; not shown for the rate",
          note="Computing goes with the level of the best model. Not shown for the rate of gain.",
@@ -253,10 +255,11 @@ LEAVES_OUT = ("Whether months of lead are worth what they cost both countries is
               "the numbers needed, without parts others can cut off {{k65 b35}}. Either could come for reasons unrelated to the controls. Beijing's side of the dispute and the "
               "cost of the controls are in the full verdict, not yet published.")
 WHO_WROTE = ("This page, like the full verdict, was written by an Anthropic model. Anthropic argues for the controls and competes "
-             "with China's labs, and its own figures carry much of links 1 and 3. Epoch AI, the Institute for AI Policy and Strategy, "
-             "the Institute for Progress, the Forecasting Research Institute and RAND, whose figures appear here, are all funded by one "
-             "foundation, Coefficient Giving {{s25 s26 s27 s28 s29}}: where they agree, that is weaker support than their number "
-             "suggests. The funder's index shows awards, not influence; no record was found of it shaping a method or a result. Its own "
+             "with China's labs, and its own figures carry much of links 1 and 3; Nvidia, whose chips the controls keep from China, "
+             "and Microsoft committed in November 2025 to invest up to $10 billion and up to $5 billion in it {{e77}}. Epoch AI, the "
+             "Institute for AI Policy and Strategy, the Institute for Progress, the Forecasting Research Institute and RAND, whose "
+             "figures appear here, have all had grants from one foundation, Coefficient Giving, formerly Open Philanthropy "
+             "{{s24 s25 s26 s27 s28 s29}}: where they agree, that is weaker support than their number suggests. The funder's index shows awards, not influence; no record was found of it shaping a method or a result. Its own "
              "published aim leans to the hawks': \"very important for democracies to maintain their competitive advantage in AI over "
              "authoritarian countries\" {{s34}}; it has also funded a critic of the earlier controls {{s35}}, and its managing director "
              "of public policy sits on the Institute for Progress's board {{s37}}. METR \"has not accepted funding from AI companies, "
@@ -315,7 +318,7 @@ NAME_TEXT['adj-argmap-13'] = "Epoch AI, GPU clusters, the public data file (gpu_
 URL_FOR = {'adj-argmapxo-p01': 'https://x.com/i/status/2118675575133159681'}   # a page saved through X's API links to the post
 # The funder's grants index was saved from the search service behind its grants page; that address carries the site's own search
 # key (served to every visitor), and a published page carries no API key, so the page and the pointer table link the grants page.
-URL_FOR.update({sid: 'https://coefficientgiving.org/grants/' for sid in ('g3-cg-y2023', 'g3-cg-y2025', 'g3-cg-y2026')})
+URL_FOR.update({sid: 'https://coefficientgiving.org/grants/' for sid in ('g3-cg-y2023', 'g3-cg-y2025', 'g3-cg-y2026', 'ea-ag-funders-3')})
 OWN = {'s17': "This project's two recounts, by one rule, of four evaluators' published files",
        's04': "This project's tally of Epoch AI's estimates of AI chips by country, recounted twice",
        's05': "This project's tally of Epoch AI's estimates of AI chips by country, recounted twice"}
@@ -341,7 +344,8 @@ LAG_FIG = ("The chip gap grew from about four to seven times in eighteen months.
            "by this project's tally of Epoch AI's estimates; computing rented abroad is left out.",
            "On Epoch AI's file from Sept 6, 2023, by that rule, the lag averaged 7.0 months, at its lowest 1.1 (Jan 20, 2025) and at its "
            "highest 14.8 (June 6, 2024) {{s39}}. Since Jan 20, 2025, in this page's straight-line fits, it has grown by 0.4 to 3.1 "
-           "months a year by each of six ways of dating a match, and moved neither way since January 2026; fitted from January 2024, "
+           "months a year by each of six ways of deciding when an American model first matched China's best, and moved neither way "
+           "since January 2026; fitted from January 2024, "
            "it narrows by 0.5 to 2.5 a year {{s39}}. Epoch's own count, by its own rule, had it never under four months and at most 14, to January 2026 "
            "{{c01}}: Epoch counts from the last time the leading American model was the same as or worse than the Chinese best, treating "
            "scores within one point as the same {{c02}}. The chip tally counts arrivals since January 2022, not earlier stock, and "
@@ -387,9 +391,11 @@ RAND_FIG = ("In RAND's simulations the head start mainly changes how far a lead 
             'capital, not odds {{j23}}. Of the runs that reach a hundredfold gap, 96% involve AI improving AI {{j25}}.')
 GLOSS = {1: "Mythos: a line of Anthropic's models, from Claude Mythos Preview (its card of April 2026) to Claude Mythos 5.2 "
             "(November 2026) {{h25 g35}}.",
-         3: "Distillation, the copying at issue: training one model on another model's answers. Labs now hide or "
-            "summarise their models' step-by-step reasoning, the part most useful to a copier; an attack is an attempt to draw it out "
-            "{{i32 i34}}."}
+         3: "Distillation, the copying at issue: training one model on another model's answers, which three American security "
+            "agencies call \"a legitimate and useful technique in AI research\" in itself {{s06}}. The paper's charge is of "
+            "\"distillation attacks\", in which labs \"create thousands of fraudulent accounts to circumvent access controls on US AI "
+            "models and systematically harvest their outputs\" {{zs401}}. Labs now hide or summarise their models' step-by-step "
+            "reasoning, the part most useful to a copier, and attacks try to draw it out {{i32 i34}}."}
 WHO_TITLE = "The chain is not Anthropic's alone"
 WHO_LEDE = "Who else states a link, asks whether it holds, or says the opposite. Chosen from the sources behind the full verdict; not a census."
 PLANT = ('"compute advantage has no bearing on algorithmic advantage" {{e01}}', False)   # the control: must NOT be found
@@ -428,6 +434,8 @@ def found(q, ids, rows):
 # words, not cuts, so this one stops the build unless the page prints that other half beside the quotation (TURN_OK, each read).
 TURN = re.compile(r'^["\'’”)\]]*\s*(?:[,;:\-]\s*)?(but|or|though|although|yet|unless|except|whereas|however|while|albeit)\b')
 TURN_OK = {
+    'If these scaling laws continue for only a year or two longer':
+        'the "or" that follows gives another name for the same thing, "a country of geniuses in a datacenter", which the page prints next (am21)',
     'nominally below the 2x threshold set in our RSP':
         'the page prints beside it that the estimate "varies considerably depending on which benchmarks and model snapshots are included in the fit" (g33)',
     'Most relevant researchers at METR and Anthropic lean toward':
@@ -920,7 +928,7 @@ def build():
     today = L.build_date() if PUBLIC else datetime.date.today()      # the public build prints the date of the page it reproduces
     n_side = len({f for _, f in refs.cited if f in side})
     WORDS = ('no one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen '
-             'nineteen twenty').split()
+             'nineteen twenty twenty-one twenty-two twenty-three twenty-four twenty-five').split()
     made = (f"Built {today.strftime('%b')} {today.day}, {today.year} from the checked facts behind the full verdict, and from {WORDS[n_side]} facts "
             "read for this page (Google DeepMind's own use of AI, Toby Ord's posts, a Reuters report as Mint carries it, a passage of the "
             "Institute for Progress, Epoch AI's page on its GPU-clusters data, this page's computations on two of Epoch AI's files, METR's "
@@ -932,8 +940,8 @@ def build():
             "hawks' case; their readings follow Part 5 of the verdict, as does the first premise's level; its direction since January 2025 "
             "is this page's own straight-line fit to the verdict's two recounts, computed by its build script (Part 5, fitting from "
             "January 2024, finds the direction not established). The second premise's reading is this page's "
-            "own, from the facts it cites, most of them those of Part 5 on link 1; the verdict's Part 6 asks whether Washington acted "
-            "on such urgency, and tests neither premise.")
+            "own, from the facts it cites, most of them those of the verdict's Part 5 on link 1 and of its Part 6; Part 6 asks whether "
+            "Washington acted on such urgency, and tests neither premise.")
     assert not WORDS_ONLY, f'quotations found only in a fact\'s saved words, not on its saved page: {WORDS_ONLY[:3]}'
     page = f"""<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
