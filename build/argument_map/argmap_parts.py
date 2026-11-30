@@ -321,9 +321,13 @@ def rand_chart(refs, problems, sq):
 
 # ---------- who else states a link
 WHO = [  # who, when, link(s), how, words with their reference
-    ("Institute for Progress", "October 2026", "1 and 4", "Asserts",
-     'US AI companies "are increasingly using their compute advantage to automate AI R&D" {{e58}}; of the lead its policies would add, '
-     '"These gains will compound" {{am11}}.'),
+    # Nov 30, a reader's finding: the first quotation sits inside the hedge that names its model's limitation; shown whole
+    ("Institute for Progress", "October 2026", "1 and 4", "Asserts; its own model leaves the speed-up out",
+     'A lasting efficiency edge "might be likely given US AI companies are increasingly using their compute advantage to automate AI R&D", '
+     'which its model leaves out, "a key limitation" {{e58}}; of the lead its policies would add: "These gains will compound, and even a '
+     'few months of added lead could be highly meaningful by the end of 2027" {{am11}}.'),
+    ("Google DeepMind, in its own report", "October 2026", "1", "Says the opposite, for its own lab",
+     'There is "currently no significant end-to-end acceleration of AI R&D, AI-driven or otherwise" {{g30}}.'),
     ("Onni Aarne, in The Substrate", "February 2026", "4", "Asserts as possible",
      'Feedback loops that favour incumbents "may create first-mover advantages strong enough to make an early lead from chip controls nearly unassailable" {{h56}}.'),
     ("Oren Cass, to a House committee", "January 2026", "Another route", "Asserts",
@@ -333,12 +337,16 @@ WHO = [  # who, when, link(s), how, words with their reference
      'Where it accelerates, catching up is hard and China races at full speed, "Washington would tighten export controls to the limits of enforceability" {{j28}}.'),
     ("Jake Sullivan", "February 2026", "3 and 4", "States the other case",
      'If any advance by one company "can be rapidly followed by another company", "we\'re in much less of a winner-take-all world"; he calls it "a totally credible scenario" {{e63}}.'),
-    ("Ben Buchanan, an AI adviser to President Biden", "November 2026", "4", "A lead to spend, not to keep",
+    ("Nathan Lambert, who writes on open models", "September 2026", "3", "Says the copying adds little",
+     'If copying of American models were fully prevented, the gap to China\'s open models "would only increase by 1-2 months" {{ua03}}.'),
+    ("Ben Buchanan, an AI adviser to President Biden", "January and November 2026", "4", "A lead to spend, not to keep",
      'China\'s dependence on American computing was a way "to build a lead for the United States. And then to, if you\'d like, spend that lead on safety" {{zc34}}. '
      'He helped write some of the chip controls and says: "I do some advising for Anthropic and other cyber and AI companies" {{e66}}.'),
     ("A congressional commission", "November 2026", "4", "Says time, not permanence",
      'The controls\' "value is primarily in buying time rather than permanently preventing Chinese technological progress" {{j29}}.'),
-    ("China's standards body under the internet regulator", "September 2026", "1", "States the same premise",
+    ("RAND", "February 2026", "4", "Says feedback matters more than months",
+     'In its simulations the length of a head start "mainly affects severity, not regime incidence" {{j24}}.'),
+    ("China's cybersecurity standards committee (TC260), guided by the internet regulator", "September 2026", "1", "States the same premise",
      'AI "has demonstrated a self-accelerating trend of model and algorithm autonomous learning, optimization, and recursive self-improvement" {{i57}}.'),
     ("Three writers in China's Economic Observer", "Undated", "2", "State it from the other side",
      "American labs quickly absorb Chinese teams' efficiency gains, add ten times the computing, and the gap opens again (in this page's English) {{f84}}."),

@@ -31,6 +31,7 @@ adj-convert-11	https://www.rand.org/pubs/research_reports/RRA4444-1.html
 adj-convert-31	https://english.mofcom.gov.cn/News/SpokesmansRemarks/art/2026/art_9b97b0c7213742c9946830e5aa6c923d.html
 adj-convert-42	https://epoch.ai/data-insights/us-vs-china-eci
 adj-convert-44	https://www.lesswrong.com/posts/emigsbmpWiJxRkDvw/frontier-clock-tracking-the-us-china-ai-gap
+adj-convert-45	https://www.nist.gov/news-events/news/2026/05/caisi-evaluation-deepseek-v4-pro
 adj-convert-47	https://www.aisi.gov.uk/blog/how-far-behind-the-frontier-are-leading-open-weight-models-on-cyber
 adj-convert-70	https://www.rand.org/content/dam/rand/pubs/research_reports/RRA4400/RRA4444-1/RAND_RRA4444-1.pdf
 adj-convert-92	https://cset.georgetown.edu/publication/artificial-intelligence-in-competition/
@@ -49,6 +50,7 @@ adj-labcrunch-7	https://finance.sina.cn/2026-01-10/detail-inhfvxam8602067.d.html
 adj-labpanel-1	https://epoch.ai/latest/introducing-the-ai-chip-users-explorer
 adj-labpanel-42	https://epoch.ai/data/ai_chip_users_year_end_by_lab.csv
 adj-labpanelc-670	https://arxiv.org/abs/2507.10618
+adj-lagwho-37	https://arena.ai/blog/series-b
 adj-modelsb-64	https://arxiv.org/pdf/2609.15802
 adj-ns-sec-sx1ax2-wayback	https://www.sec.gov/Archives/edgar/data/2130357/000162828026072484/anthropicpbc-sx1ax2.htm
 adj-opbiden-142	https://www.defenseone.com/policy/2025/01/new-ai-export-rule-aims-ease-sales-allies-limit-leaks-others/402125/
@@ -83,10 +85,12 @@ cn-tolerate-fr	https://www.federalregister.gov/documents/2026/11/19/2026-23529/a
 cn-tolerate-ifp	https://ifp.org/how-to-increase-americas-ai-lead-over-china/
 cn-usdocs-uscc-2026-ch8	https://www.uscc.gov/sites/default/files/2026-11/Chapter_8--Silicon_to_Sovereignty_Chinas_Bid_to_Control_the_AI_Tech_Stack.pdf
 ct-epoch-huawei-roadmap-2031	https://epoch.ai/publications/huaweis-roadmap-to-2031
+ea-ag-quoted-3	https://metr.org/about
 ea-ln-hfa12b-29	https://darioamodei.com/post/policy-on-the-ai-exponential?_hsmi=423490616
 ea-ln-labs-56	https://openai.com/index/combatting-adversarial-distillation/
 ea-ln-outlets1-135	https://www.chinatalk.media/p/the-remote-access-rule-will-slow
 ea-ln-r7c05b-17	https://metr.org/blog/2026-05-19-frontier-risk-report/
+ea-ln-r7k06-70	https://coefficientgiving.org/research/our-approach-to-ai-safety-and-security/
 ea-ln-r7o16b-68	https://www.cnas.org/publications/reports/adversarial-distillation
 ea-ln-r7w48b-59	https://forecastingresearch.org/research/recursive-self-improvement
 man-ms2-hs-048	https://www.theatlantic.com/podcasts/2026/11/whats-so-important-about-nvidias-chips/689521/
@@ -95,6 +99,9 @@ ms-ag-amodei-adolescence	https://www.darioamodei.com/essay/the-adolescence-of-te
 ms-ag-amodei-loving-grace	https://www.darioamodei.com/essay/machines-of-loving-grace
 ms-gap-whitehouse-bis-nonenforcement-20250513-feda1b	https://www.bis.gov/press-release/department-commerce-announces-rescission-biden-era-artificial-intelligence-diffusion-rule-strengthens
 ms-gf-livepress-356	https://www.livemint.com/technology/exclusiveus-chip-curbs-distillation-crackdown-threaten-chinese-ai-model-development-sources-say-11795677671352.html
+tb-ln-programme-71	https://ifp.org/author/caleb-watney/
+tb-r2-primary-54	https://coefficientgiving.org/research/our-progress-in-2023-and-plans-for-2024/
+tb-r4c-r6g03-16	https://leap.forecastingresearch.org/reports/wave5
 tb-r4c-r6g15b-7	https://metr.org/blog/2026-11-20-q4-2026-capability-update/
 tb-r4c-r6h14-229	https://www.the-substrate.net/p/endgames-for-export-controls
 tb-r4c-r6h15-29	https://www.cnas.org/publications/cnas-insights/cnas-insights-america-must-expand-not-weaken-ai-export-controls-at-upcoming-talks-with-china
