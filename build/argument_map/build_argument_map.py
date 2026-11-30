@@ -167,8 +167,11 @@ LINKS = [
                'China\'s labs report using AI on their own research too: Zhipu says research agents build its training environments, in a pipeline that "still involves a considerable amount of human intervention" {{g59}}. On an independent test of research tasks the best American agent scores 0.446 and the best Chinese 0.368 {{i41}}: a difference in degree.'],
          ),
     dict(n=3, claim="The gains leak too slowly to close the gap",
-         firm='as a condition not yet met',
-         quote='"To date, by allowing export control evasions and distillation attacks, we have let the CCP\'s AI efforts trail closely up the frontier curve." {{j75}}',
+         firm='in its scenario where access to American AI continues',
+         # the paper's own statement of the link, from its second scenario: continued access lets China's labs close the gap (Nov 29,
+         # owner's choice; the earlier card sentences, "To date, by allowing export control evasions ..." and "If policymakers ... act
+         # to close these two channels ...", were not the link's own words)
+         quote='"Continued access to US frontier AI for AI R&D has also enabled AI labs in China to close the gap and approach parity with their US counterparts." {{j75}}',
          by="Anthropic, May 14, 2026",
          status="Some routes narrowing, by two labs' own figures",
          note="The gains leaked at scale, by the accusers' accounts; how much the leak gave overall has not been measured.",
