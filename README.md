@@ -26,13 +26,15 @@ what cuts against it, with numbered sources.
   `fact` (the fact's id), `saved_copy` (the id of the saved copy of the page; empty for this project's own computations),
   `address`, `saved_utc` and `saved_sha256` (when the copy was saved and the fingerprint of what was saved), `words` (the words
   the page relies on, or for a computation, how it was made).
+- `build/`: the script that builds the page and its inputs, so that the page can be rebuilt from this repository alone. See
+  `REPRODUCE.md`.
 - `LICENSE.md`.
 
-## Not yet here
+## Rebuild it
 
-The script that builds the page, and the inputs of the page's own computations (the two recounts of the model lag, the chip tally,
-the straight-line fits of the lag), run against the project's saved pages and fact tables, which are not in this repository yet.
-They will follow, so that the page can be rebuilt from the repository.
+With Python 3.10 or newer and nothing else installed: `python3 build/argument_map/build_argument_map.py --check` builds the page
+and says whether it is the same, byte for byte, as `index.html`. `REPRODUCE.md` says what the build checks and what it takes as
+given.
 
 ## Corrections
 

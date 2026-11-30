@@ -2,7 +2,7 @@
 
 This repository holds three kinds of material, and each is offered on its own terms.
 
-## 1. Scripts (none yet; those added later): MIT License
+## 1. The scripts under `build/` (`*.py`): MIT License
 
 Copyright (c) 2026 the author of this repository
 
@@ -33,6 +33,12 @@ correction.
 - Passages quoted from papers, reports, filings, posts, transcripts and statements belong to their publishers, authors and
   speakers. They are quoted so that a reader can check each line against its source.
 - The list of sources gives addresses and fingerprints of pages that are not included; those pages belong to their owners.
+  `build/argument_map/public_inputs/windows.tsv` holds, from those pages, the words the page quotes and the 100 characters
+  that follow each, so that the build can repeat its checks; they belong to the pages' owners.
+- Epoch AI's two data files (`build/argument_map/public_inputs/epoch_benchmarked_models.csv`, `gpu_clusters.csv`) are Epoch
+  AI's, which offers them under the Creative Commons Attribution licence: credit Epoch AI (https://epoch.ai/data).
+- The two font files under `build/kit_v2/` are Inter, by The Inter Project Authors, under the SIL Open Font License 1.1
+  (`build/kit_v2/OFL.txt`); the page embeds them.
 - Names and marks of companies and organisations belong to their owners.
 
 Nothing here is legal advice, and nothing here grants rights in that third-party material.
