@@ -702,6 +702,13 @@ sup a:hover{text-decoration:underline}
 .val{position:absolute;top:50%;transform:translateY(-50%);font-size:13px;font-weight:700;white-space:nowrap;
   font-variant-numeric:tabular-nums;background:#ffffff;padding:0 2px}
 .fnote{margin:14px 0 0;color:var(--grey);font-size:13px;line-height:1.45;max-width:64em;text-wrap:pretty}
+.part{cursor:pointer}
+.docs{margin:14px 0 0;padding:10px 14px 12px;border-left:3px solid var(--hawk);background:#f6f8fb;font-size:13.5px;line-height:1.45;max-width:64em}
+.docs-h{margin:0 0 6px}
+.docs ol{margin:0;padding-left:26px;color:var(--grey)}
+.docs li{margin:0 0 4px}
+.docs li a{color:var(--ink);text-decoration:underline;text-decoration-color:var(--axis);text-underline-offset:2px}
+.docs-x{margin-top:6px;font:inherit;font-size:13px;color:var(--ink);background:#ffffff;border:1px solid var(--axis);border-radius:4px;padding:3px 10px;cursor:pointer}
 
 .sources{margin-top:56px;border-top:1px solid var(--axis);padding-top:22px}
 .sources ol{margin:12px 0 0;padding-left:26px;columns:2;column-gap:48px;color:var(--grey);font-size:13px;line-height:1.45}
@@ -1014,8 +1021,13 @@ def build():
   </ol>
   <p class="made">{typo(html.escape(made, quote=False))}</p>
 </section>
-</main></body></html>
+</main>
+<script>
+{PARTS_JS}
+</script>
+</body></html>
 """
+    page = link_parts(page, refs)
     cited = ['ref\tfact\tpage\taddress\tsaved_words'] + [
         '\t'.join((str(n), f, rows[f]['sid'], (URL_FOR.get(rows[f]['sid']) or L.url_of(rows[f]['sid']) if rows[f]['sid'] else '') or '', re.sub(r'\s+', ' ', rows[f]['exact_words'])))
         for n, f in sorted(refs.cited)]
@@ -1024,6 +1036,39 @@ def build():
           f'the planted false quotation was refused (control behaves); none cut before a but/or on its page '
           f'({len(TURN_OK)} read exceptions; the planted cut was caught)')
     return page, '\n'.join(cited) + '\n'
+
+
+# The embedded series charts mark each part as a button "show the documents" (data-facts: the facts it draws). link_parts gives
+# each part the page's reference numbers for those facts (data-refs); PARTS_JS shows those sources, copied from the page's own
+# list, under the chart on a click or Enter, with a Close button.
+PARTS_JS = """(function(){
+function open(g){
+var fig=g.closest('figure');if(!fig)return;
+var box=fig.querySelector('.docs');
+if(!box){box=document.createElement('div');box.className='docs';box.setAttribute('aria-live','polite');fig.insertBefore(box,fig.querySelector('.fnote'));}
+box.textContent='';
+var h=document.createElement('p');h.className='docs-h';var b=document.createElement('strong');b.textContent=g.getAttribute('data-label');
+h.appendChild(b);h.appendChild(document.createTextNode(': the documents behind it'));box.appendChild(h);
+var ol=document.createElement('ol');
+g.getAttribute('data-refs').split(' ').forEach(function(n){var s=document.getElementById('r'+n);if(!s)return;var li=s.cloneNode(true);li.removeAttribute('id');li.value=Number(n);ol.appendChild(li);});
+box.appendChild(ol);
+var x=document.createElement('button');x.type='button';x.className='docs-x';x.textContent='Close';
+x.addEventListener('click',function(){box.remove();g.focus();});box.appendChild(x);}
+document.addEventListener('click',function(e){var g=e.target.closest&&e.target.closest('g.part');if(g)open(g);});
+document.addEventListener('keydown',function(e){var g=e.target;if((e.key==='Enter'||e.key===' ')&&g.matches&&g.matches('g.part')){e.preventDefault();open(g);}});
+})();"""
+
+
+def link_parts(page, refs):
+    """Give every chart part (data-facts) the page's reference numbers for its facts as data-refs; each part must get one."""
+    by_fact = {}
+    for n, f in refs.cited: by_fact.setdefault(f, set()).add(n)
+
+    def one(m):
+        ns = sorted({n for f in m.group(1).split() for n in by_fact.get(f, ())})
+        assert ns, ('a chart part has no fact cited on the page', m.group(1))
+        return f'{m.group(0)} data-refs="{" ".join(map(str, ns))}"'
+    return re.sub(r'<g class="part" data-facts="([^"]+)"', one, page)
 
 
 def audit(page):
@@ -1036,6 +1081,11 @@ def audit(page):
     faults += [f'link carries a key: {h[:80]}' for h in hrefs if re.search(r'api[-_]?key|apikey|access[-_]?token|[?&](key|token)=', h, re.I)]
     used = {int(n) for n in re.findall(r'href="#r(\d+)"', page)}
     listed = {int(n) for n in re.findall(r'<li id="r(\d+)"', page)}
+    parts = re.findall(r'<g class="part"[^>]*>', page)
+    faults += [f'chart part without its references: {p[:90]}' for p in parts if not re.search(r'data-refs="\d+( \d+)*"', p)]
+    faults += [f'chart part names an unlisted reference: {p[:90]}' for p in parts
+               for n in re.findall(r'data-refs="([\d ]+)"', p)[:1] for k in n.split() if int(k) not in listed]
+    if parts and 'g.part' not in page: faults.append('chart parts are marked as buttons but the page has no handler for them')
     faults += [f'reference {n} cited but not listed' for n in sorted(used - listed)]
     faults += [f'source {n} listed but never cited' for n in sorted(listed - used)]
     if listed != set(range(1, len(listed) + 1)): faults.append('sources are not numbered 1..n without gaps')
@@ -1067,6 +1117,7 @@ def audit_controls(page):
     plants.append(page.replace('</h1>', ' "x"</h1>', 1))
     plants.append(re.sub(r'<blockquote class="lq"><p>.*?</p>', '<blockquote class="lq"><p>words of another link</p>', page, count=1, flags=re.S))
     plants.append(page.replace('href="https://', 'href="https://example.org/x?x-algolia-api-key=0&amp;u=https://', 1))
+    plants.append(re.sub(r' data-refs="[\d ]+"', '', page, count=1))
     return [bool(audit(p)) for p in plants]
 
 
