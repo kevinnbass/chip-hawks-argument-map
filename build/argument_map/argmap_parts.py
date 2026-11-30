@@ -111,6 +111,23 @@ def lag_fits():
     return out
 
 
+def aa_fit():
+    """Artificial Analysis's own leaderboard (Nov 30): the lag inside each Internet Archive capture of its models page on which
+    this page's two independent recounts agree (data/aa_archive/agreed_series.tsv: Oct 2024 to Jun 2026; captures cut short,
+    captures carrying only the page's chart selection, and those with fewer than five Chinese models are left out by both).
+    The straight-line slope from R1's day, in months a year, the range of slopes leaving out any one capture, the mean and
+    count since then, and the lowest and highest lag of the whole agreed series."""
+    ag = list(csv.DictReader(open(LAGDIR / 'aa_archive/agreed_series.tsv', encoding='utf-8'), delimiter='\t'))
+    assert len(ag) >= 15 and all(abs(float(r['lag_first']) - float(r['lag_second'])) <= 0.05 for r in ag), 'the two recounts differ'
+    pts = [(datetime.date.fromisoformat(r['day']), float(r['lag_second'])) for r in ag]
+    d0 = datetime.date(2023, 1, 1)
+    since = [((d - d0).days, v) for d, v in pts if d >= R1_DAY]
+    loo = [_slope(since[:i] + since[i + 1:]) for i in range(len(since))]
+    lo, hi = min(pts, key=lambda p: p[1]), max(pts, key=lambda p: p[1])
+    return dict(slope=round(_slope(since), 2), loo=(round(min(loo), 1), round(max(loo), 1)), mean=round(sum(v for _, v in since) / len(since), 1),
+                n=len(since), first=pts[0][0], last=pts[-1][0], low=lo, high=hi)
+
+
 def labs_slope(refs, problems, sq):
     scores = lab_scores(); h01 = refs.rows['h01']
     for lab, n, needle in COMPUTE:

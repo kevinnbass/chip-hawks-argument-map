@@ -1,0 +1,21 @@
+capture	day	lag_first	lag_second	china_model	china_score	match_model	match_date	match_score
+adj-wb-aa-models-20241008130131	2024-10-08	4.86	4.86	Qwen2.5 Instruct 72B	75.2	GPT-4o (May '24)	2024-05-13	76.7
+adj-wb-aa-models-20241118204324	2024-11-18	6.21	6.21	Qwen2.5 Instruct 72B	75.2	GPT-4o (May '24)	2024-05-13	76.7
+adj-wb-aa-models-20241214010144	2024-12-14	7.06	7.06	Qwen2.5 Instruct 72B	77.2	GPT-4o (May '24)	2024-05-13	77.5
+adj-wb-aa-models-20250121193201	2025-01-21	4.3	4.30	DeepSeek V3	78.5	o1-preview	2024-09-12	86.4
+adj-wb-aa-models-20250210084927	2025-02-10	2.2	2.20	DeepSeek R1	88.8	o1	2024-12-05	90.3
+adj-wb-aa-models-20250314090614	2025-03-14	3.25	3.25	DeepSeek R1	60.17	o1	2024-12-05	61.89
+adj-wb-aa-models-20250414150546	2025-04-14	4.27	4.27	DeepSeek R1	60.22	o1	2024-12-05	61.89
+adj-wb-aa-models-20250514104223	2025-05-14	3.38	3.38	Qwen3 235B A22B (Reasoning)	62.32	o3-mini (high)	2025-01-31	65.51
+adj-wb-aa-models-20250615190555	2025-06-15	2.69	2.69	DeepSeek R1 0528 (May '25)	68.29	Gemini 2.5 Pro Preview (Mar' 25)	2025-03-25	68.87
+adj-wb-aa-models-20250717223316	2025-07-17	3.75	3.75	DeepSeek R1 0528 (May '25)	68.29	Gemini 2.5 Pro Preview (Mar' 25)	2025-03-25	68.87
+adj-wb-aa-models-20250814192638	2025-08-14	3.94	3.94	Qwen3 235B A22B 2507 (Reasoning)	63.59	o3	2025-04-16	67.07
+adj-wb-aa-models-20250915200421	2025-09-15	4.99	4.99	Qwen3 235B A22B 2507 (Reasoning)	57.47	o3	2025-04-16	65.2
+adj-wb-aa-models-20251014114120	2025-10-14	5.95	5.95	DeepSeek V3.1 Terminus (Reasoning)	57.71	o3	2025-04-16	65.45
+adj-wb-aa-models-20251112055024	2025-11-12	3.19	3.19	Kimi K2 Thinking	66.98	GPT-5 (high)	2025-08-07	68.47
+adj-wb-aa-models-20251215144142	2025-12-15	4.27	4.27	Kimi K2 Thinking	66.98	GPT-5 (high)	2025-08-07	68.47
+adj-wb-aa-models-20260113162300	2026-01-13	5.22	5.22	GLM-4.7 (Reasoning)	41.68	GPT-5 (high)	2025-08-07	44.12
+adj-wb-aa-models-20260214092252	2026-02-14	2.69	2.69	GLM-5 (Reasoning)	49.64	Claude Opus 4.5 (Reasoning)	2025-11-24	49.69
+adj-wb-aa-models-20260415044822	2026-04-15	2.27	2.27	GLM-5.1 (Reasoning)	51.41	GPT-5.3 Codex (xhigh)	2026-02-05	53.56
+adj-wb-aa-models-20260515042541	2026-05-15	2.79	2.79	Kimi K2.6	53.904517585423	Gemini 3.1 Pro Preview	2026-02-19	57.1754980007686
+adj-wb-aa-models-20260614181321	2026-06-14	3.78	3.78	Qwen3.7 Max	56.5844517545098	Gemini 3.1 Pro Preview	2026-02-19	57.1754980007686

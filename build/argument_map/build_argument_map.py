@@ -53,10 +53,13 @@ CLOSE = dict(
     # able to stay close on intelligence through two workarounds", is its diagnosis of how they stay close (the leak, link 3)
     quote='"on model intelligence, AI labs in the People\'s Republic of China (PRC), under the jurisdiction and control of the Chinese Communist Party (CCP), are not far behind" {{zs401}}',
     by="Anthropic, May 14, 2026",
-    status="Close behind, by months; wider since early 2025",
+    # Nov 30: "wider since early 2025" held for the two series the page fitted; a third long series, Artificial Analysis's own
+    # leaderboard recounted twice inside the Internet Archive's monthly copies (am22), held level, so the status names the count
+    status="Close behind, by months; wider since early 2025 on two of three records",
     note="About seven months on Epoch AI's index today, up from about one, by this page's rule, when DeepSeek's R1 came out in "
          "January 2025 (Epoch AI's own count never went under four); flat on that index since January 2026, and still widening on "
-         "LMArena's. As a share of the score, two measures put the gap at about 3%.",
+         "LMArena's. On Artificial Analysis's own leaderboard, as the Internet Archive saved it, the lag has held level since then, at "
+         "about 3.7 months. As a share of the score, two measures put the gap at about 3%.",
     own=[
         'The same paper credits their closeness to "their talent, their knack for exploiting loopholes around these export controls, and their large-scale distillation attacks" {{zs401}}, and names "two workarounds": chips smuggled or rented abroad, and copying of American models. It puts the American lead at "at least several months", estimates that "are necessarily uncertain" {{zs401}}. China\'s commerce ministry, answering an American security advisory of September 2026, called the charge of "industrial-scale" copying "groundless and legally unsound" {{i25}}; link 3 sets out the evidence.',
         'Its second scenario, if America does not act: "AI firms in China have quickly taken advantage—catching up to the frontier and even overtaking America" {{zs401}}; told in full, that scenario has China\'s models "only a few months behind US models" {{e03}}. Its aim is a lead of 12 to 24 months by 2028 {{j75}}; today\'s seven months lies between the two. The window to lock in that lead "will not necessarily remain open for long" {{j75}}. Of computing today, by contrast, it says "the compute gap appears to be widening" {{zs401}}.',
@@ -74,10 +77,14 @@ CLOSE = dict(
         'gap between the internally deployed frontier and the public frontier trend is approximately 66 days" {{i63}}. And on its '
         'own tests, some not public, the American government\'s AI evaluation centre found DeepSeek V4 Pro like an American model '
         'released about 8 months before it, where DeepSeek\'s own figures put it about 2 months behind {{c13}}.',
-        'Since DeepSeek\'s R1 came out on Jan 20, 2025, the day of the lowest lag on Epoch AI\'s index by this page\'s rule, both series have widened. In '
+        'Since DeepSeek\'s R1 came out on Jan 20, 2025, the day of the lowest lag on Epoch AI\'s index by this page\'s rule, two of '
+        'three long series have widened and the third has held level. In '
         'this page\'s straight-line fits to the two recounts, the lag on Epoch AI\'s index has grown by 0.4 to 3.1 months a year since '
         'then by each of six ways of deciding when an American model first matched China\'s best, and moved neither way since January 2026 (from −2.1 to +2.0 a year) {{s39}}; on '
-        'LMArena\'s it has grown by 4.7 to 7.7 a year by each of three, and by 3.9 to 5.6 in 2026 {{s17}}. Fitted from January 2024, '
+        'LMArena\'s it has grown by 4.7 to 7.7 a year by each of three, and by 3.9 to 5.6 in 2026 {{s17}}. On Artificial Analysis\'s '
+        'own leaderboard, recounted twice for this page inside each monthly copy of its page that the Internet Archive saved from '
+        'October 2024 to June 2026, it has held level since then: 3.7 months on average, a slope of −0.1 months a year (from −0.4 to '
+        '+0.2 leaving out any one copy) {{am22}}. Fitted from January 2024, '
         'so taking in the high of June 2024, the lag on Epoch AI\'s index narrows instead, by 0.5 to 2.5 months a year {{s39}}: the direction '
         'turns on where the fit starts.',
         'One tracker, the Frontier Clock, finds that, "while noisy, the US-China gap has grown by around 2.4 months per year", with a range from narrowing by 2.0 to widening by 3.3 a year that counts only the uncertainty from the choice of benchmarks, and none that narrows once its most uncertain months are left out; it "looks roughly flat from January 2026 onwards", and it notes that a month behind today is a bigger gap in capability than a month behind a year ago {{c12}}. No Chinese model has yet matched Anthropic\'s release of June 9, 2026 on the Institute for AI Policy and Strategy\'s statistical test {{i80}}, though on Epoch AI\'s index China\'s best, Moonshot\'s Kimi K3.1 Pro, scores within that model\'s range {{h44}} and at or above 19 of the 34 American models released after June 9 that the file scores {{am14}}; two outside audits question its scores on single benchmarks {{i49 i50}}.',
@@ -315,7 +322,10 @@ NAME_TEXT = {   # a saved page several facts cite, named for the whole of it
     'g3-cg-y2025': "Coefficient Giving's grants index (the funder's own search index of its awards), awards of 2025, saved Nov 25, 2026",
     'g3-cg-y2023': "Coefficient Giving's grants index (the funder's own search index of its awards), awards of 2023, saved Nov 25, 2026"}
 NAME_TEXT['adj-argmap-13'] = "Epoch AI, GPU clusters, the public data file (gpu_clusters.csv), saved Nov 29, 2026; computed on this page"
+NAME_TEXT['adj-wb-aa-models-20260614181321'] = ("Artificial Analysis, its models page as the Internet Archive saved it each month, "
+                                                 "here the last copy used, Jun 14, 2026; the lag recounted twice on this page")
 URL_FOR = {'adj-argmapxo-p01': 'https://x.com/i/status/2118675575133159681'}   # a page saved through X's API links to the post
+URL_FOR['adj-wb-aa-models-20260614181321'] = 'https://web.archive.org/web/20260614181321/https://artificialanalysis.ai/models'
 # The funder's grants index was saved from the search service behind its grants page; that address carries the site's own search
 # key (served to every visitor), and a published page carries no API key, so the page and the pointer table link the grants page.
 URL_FOR.update({sid: 'https://coefficientgiving.org/grants/' for sid in ('g3-cg-y2023', 'g3-cg-y2025', 'g3-cg-y2026', 'ea-ag-funders-3')})
@@ -338,7 +348,7 @@ LABS_FIG = ("Among five American labs, computing roughly orders the best models.
             "level, each inside the other's interval: a point or two on the index lies within its own ranges {{h43}}. Meta's gain starts "
             "from a model of April 2025. The scores and gains are this page's arithmetic on Epoch AI's file, checked against two earlier "
             "recounts {{h44}}.")
-LAG_FIG = ("The chip gap grew from about four to seven times in eighteen months. The lag fell to about a month in January 2025 and has widened since",
+LAG_FIG = ("The chip gap grew from about four to seven times in eighteen months. On Epoch AI's index the lag fell to about a month in January 2025 and has widened since",
            "Top: the daily lag of China's best model on Epoch AI's index, by one rule: on a day, the months since the earliest American "
            "model that had scored at or above the best Chinese model's score. Bottom: America's AI computing as a multiple of China's, "
            "by this project's tally of Epoch AI's estimates; computing rented abroad is left out.",
@@ -350,8 +360,9 @@ LAG_FIG = ("The chip gap grew from about four to seven times in eighteen months.
            "{{c01}}: Epoch counts from the last time the leading American model was the same as or worse than the Chinese best, treating "
            "scores within one point as the same {{c02}}. The chip tally counts arrivals since January 2022, not earlier stock, and "
            "allocates rather than counts {{s04 s05}}; one analyst puts computing rented abroad at a third of what China's companies can "
-           "use to train the largest models {{a11}}. A lag widening since early 2025 beside a widening chip gap is consistent with the "
-           "chain, but does not show that one drove the other or test whether a later speed-up would compound, and what China's models "
+           "use to train the largest models {{a11}}. A lag widening since early 2025 on this index beside a widening chip gap is "
+           "consistent with the chain (on Artificial Analysis's own leaderboard, as archived, the lag has held level since then "
+           "{{am22}}), but does not show that one drove the other or test whether a later speed-up would compound, and what China's models "
            "would be without the controls \"can't be observed directly\" {{c71}}.")
 HIST_FIG = ("In known AI clusters America and China ran close from late 2019 to early 2022. By the end of 2024 America had about four to "
             "five times China's computing",
@@ -373,7 +384,8 @@ GAP_FIG = ("China's best model trails by months on each of the four general yard
            "deployed frontier runs about 66 days ahead of the public trend {{i63}}. In score, two other measures put the American lead "
            "at about 3% {{c17 m24}}, and one tracker notes that a month behind today is a bigger gap in capability than a month behind a "
            "year ago {{c12}}. How many of those months the controls bought is not measured, and no study found ties a change in the "
-           "lag to a control.")
+           "lag to a control. Not drawn: Artificial Analysis's own page as the Internet Archive saved it each month, recounted twice "
+           "for this page, gives 2.2 to 7.1 months from October 2024 to June 2026, level since January 2025 {{am22}}.")
 MONTHS_FIG = ("The hawks' own model gives the policies it proposes about 6.6 extra months of lead over its own baseline for the end of 2027",
               "Months on one scale: what is measured today (7.1), what the Institute for Progress's policy model projects for the "
               "policies it proposes, together (6.6 more than its baseline of about 7.4 months at the end of 2027), and what "
@@ -859,6 +871,16 @@ def build():
     assert len(fits_item) == 1 and all(w in fits_item[0] for w in want), [w for w in want if not fits_item or w not in fits_item[0]]
     assert f"grown by {fit[('epoch', '2025-01-20')]} " in LAG_FIG[2] and 'narrows by 0.5 to 2.5' in LAG_FIG[2]
     assert all(lo > 0 for (s, d), (lo, hi) in A.lag_fits().items() if d == '2025-01-20'), 'not every fit since R1 widens: reword "has widened since"'
+    # Artificial Analysis's archived leaderboard (Nov 30): the numbers the page prints are this build's fit to the agreed recounts
+    aa = A.aa_fit(); sg = lambda v: f'{v:+.1f}'.replace('-', '−')
+    assert aa['n'] == 17 and abs(aa['slope']) < 0.25 and aa['loo'][0] < 0 < aa['loo'][1], ('the archived series no longer holds level since R1: reword', aa)
+    aa_words = [f"{aa['mean']} months on average", f"a slope of {sg(aa['slope'])} months a year",
+                f"from {sg(aa['loo'][0])} to {sg(aa['loo'][1])} leaving out any one copy"]
+    assert len(the(CLOSE['con'], 'two of three long series have widened and the third has held level')) == 1
+    assert all(w in the(CLOSE['con'], "Artificial Analysis's own leaderboard, recounted twice")[0] for w in aa_words), aa_words
+    assert f"about {aa['mean']} months" in CLOSE['note'] and 'two of three records' in CLOSE['status']
+    assert (f"gives {aa['low'][1]:.1f} to {aa['high'][1]:.1f} months from {aa['first'].strftime('%B %Y')} to "
+            f"{aa['last'].strftime('%B %Y')}, level since January 2025") in GAP_FIG[2], (aa['low'], aa['high'])
     col = lambda cap, items, second=None: (
         f'<div class="col"><p class="cap">{cap}</p>' + ''.join(f'<p>{R(t)}</p>' for t in items)
         + (f'<p class="cap second">{second[0]}</p>' + ''.join(f'<p>{R(t)}</p>' for t in second[1]) if second and second[1] else '')
@@ -931,15 +953,16 @@ def build():
              'nineteen twenty twenty-one twenty-two twenty-three twenty-four twenty-five').split()
     made = (f"Built {today.strftime('%b')} {today.day}, {today.year} from the checked facts behind the full verdict, and from {WORDS[n_side]} facts "
             "read for this page (Google DeepMind's own use of AI, Toby Ord's posts, a Reuters report as Mint carries it, a passage of the "
-            "Institute for Progress, Epoch AI's page on its GPU-clusters data, this page's computations on two of Epoch AI's files, METR's "
-            "present task lengths, and passages "
+            "Institute for Progress, Epoch AI's page on its GPU-clusters data, this page's computations on two of Epoch AI's files, its "
+            "two recounts of Artificial Analysis's archived pages, METR's present task lengths, and passages "
             "of Anthropic's and its chief executive's other writing on when transformative AI arrives and what it would mean), which are "
             "not yet rows of the verdict's tables (the verdict reports Toby Ord's and the Reuters report's points from other copies) and "
             "have had one reading. Every quotation on this page was found word "
             "for word in the saved copy of its source by the script that builds it. The four links are this project's arrangement of the "
             "hawks' case; their readings follow Part 5 of the verdict, as does the first premise's level; its direction since January 2025 "
-            "is this page's own straight-line fit to the verdict's two recounts, computed by its build script (Part 5, fitting from "
-            "January 2024, finds the direction not established). The second premise's reading is this page's "
+            "is this page's own straight-line fit to the verdict's two recounts and to its own two of Artificial Analysis's archived "
+            "pages, computed by its build script (Part 5, fitting from January 2024, finds the direction not established, and does "
+            "not yet hold the archived pages). The second premise's reading is this page's "
             "own, from the facts it cites, most of them those of the verdict's Part 5 on link 1 and of its Part 6; Part 6 asks whether "
             "Washington acted on such urgency, and tests neither premise.")
     assert not WORDS_ONLY, f'quotations found only in a fact\'s saved words, not on its saved page: {WORDS_ONLY[:3]}'
