@@ -27,5 +27,6 @@ fact, saved copy and address); on these inputs both come out unchanged, so `git 
 - The passages in `windows.tsv`: the project's build recorded them from its saved copies of the sources (the matched words, and
   for the cut check the 100 characters after each place a quotation stands). Many sources are press pages that are not ours to
   publish whole.
-- Three figures of the project's series, embedded as built (`build/built/`), and the two recounts of the model lag and the chip
-  tally, which other scripts of the project computed.
+- Two figures of the project's series, embedded as built (`build/built/`); the map's own copy of the yardsticks chart, which adds
+  Artificial Analysis's archived pages (`build/argument_map/built/`); and the recounts of the model lag and the chip tally,
+  which other scripts of the project computed.

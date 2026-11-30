@@ -379,12 +379,14 @@ HIST_FIG = ("In known AI clusters America and China ran close from late 2019 to 
 GAP_FIG = ("China's best model trails by months on each of the four general yardsticks recounted; it led one of them for five weeks in 2025",
            "The rule of the lag chart above, on four evaluators' own data, over different periods: 6.9 months on average on Epoch AI's "
            "index, monthly since October 2023; 4.4 on LMArena's since January 2024, and 9.5 on its leaderboard of Nov 22, 2026, its "
-           "highest; 3.0 to 8.6 on SuperCLUE's tables of 2023; 2.1 to 4.5 on six days of Artificial Analysis's in 2026.",
+           "highest; 3.0 to 8.6 on SuperCLUE's tables of 2023; on Artificial Analysis's, 2.1 to 4.5 on six days of 2026 and 2.2 to "
+           "7.1 on its own pages as the Internet Archive saved them each month from October 2024.",
            "This project's two recounts {{s17}}. The rule compares released models; METR estimated for early 2026 that the internally "
            "deployed frontier runs about 66 days ahead of the public trend {{i63}}. In score, two other measures put the American lead "
            "at about 3% {{c17 m24}}, and one tracker notes that a month behind today is a bigger gap in capability than a month behind a "
            "year ago {{c12}}. How many of those months the controls bought is not measured, and no study found ties a change in the "
-           "lag to a control. Not drawn: Artificial Analysis's own page as the Internet Archive saved it each month, recounted twice "
+           "lag to a control. The dotted line of small filled squares: Artificial Analysis's own page as the Internet Archive saved it "
+           "each month, recounted twice "
            "for this page, gives 2.2 to 7.1 months from October 2024 to June 2026, level since January 2025 {{am22}}.")
 MONTHS_FIG = ("The hawks' own model gives the policies it proposes about 6.6 extra months of lead over its own baseline for the end of 2027",
               "Months on one scale: what is measured today (7.1), what the Institute for Progress's policy model projects for the "
@@ -881,6 +883,8 @@ def build():
     assert f"about {aa['mean']} months" in CLOSE['note'] and 'two of three records' in CLOSE['status']
     assert (f"gives {aa['low'][1]:.1f} to {aa['high'][1]:.1f} months from {aa['first'].strftime('%B %Y')} to "
             f"{aa['last'].strftime('%B %Y')}, level since January 2025") in GAP_FIG[2], (aa['low'], aa['high'])
+    assert f"{aa['low'][1]:.1f} to {aa['high'][1]:.1f} on its own pages as the Internet Archive saved them" in GAP_FIG[1]
+    assert A.series_svg('07_yardsticks_map').count('data-facts="am22"') == 2, 'the yardsticks chart no longer draws the archived series'
     col = lambda cap, items, second=None: (
         f'<div class="col"><p class="cap">{cap}</p>' + ''.join(f'<p>{R(t)}</p>' for t in items)
         + (f'<p class="cap second">{second[0]}</p>' + ''.join(f'<p>{R(t)}</p>' for t in second[1]) if second and second[1] else '')
@@ -905,7 +909,7 @@ def build():
                    + A.figure(LAG_FIG[0], LAG_FIG[1], A.series_svg('06_lag'), N(LAG_FIG[2]), typo)
                    + A.figure(HIST_FIG[0], HIST_FIG[1], A.gap_chart(*A.gap_history(HIST_FIG[2], HIST_FIG[0], problems)), N(HIST_FIG[2]), typo))
         elif n == 3:
-            fig = A.figure(GAP_FIG[0], GAP_FIG[1], A.series_svg('07_yardsticks'), N(GAP_FIG[2]), typo)
+            fig = A.figure(GAP_FIG[0], GAP_FIG[1], A.series_svg('07_yardsticks_map'), N(GAP_FIG[2]), typo)
         else:
             fig = (A.figure(MONTHS_FIG[0], MONTHS_FIG[1], A.series_svg('09_months'), N(MONTHS_FIG[2]), typo)
                    + A.figure(RAND_FIG[0], RAND_FIG[1], A.rand_chart(refs, problems, sq), N(RAND_FIG[2]), typo))

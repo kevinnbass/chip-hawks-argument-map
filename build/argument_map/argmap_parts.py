@@ -19,10 +19,12 @@ def figure(title, sub, body, note, typo, cls=''):
 
 
 def series_svg(stem):
-    """The stage and phone drawings of a built figure of the series, unchanged but for their fixed size (the page sizes them)."""
+    """The stage and phone drawings of a built figure of the series, unchanged but for their fixed size (the page sizes them).
+    A stem ending _map is the map's own copy of a series figure, in this folder's built/ (the series site's built/ stays paused)."""
     out = []
+    src = HERE / 'built' if stem.endswith('_map') else BUILT
     for suffix, cls in (('.html', 'wide'), ('.phone.html', 'narrow')):
-        t = (BUILT / (stem + suffix)).read_text(encoding='utf-8')
+        t = (src / (stem + suffix)).read_text(encoding='utf-8')
         svg = t[t.index('<svg'):t.rindex('</svg>') + 6]
         head = svg[:svg.index('>') + 1]
         new = re.sub(r'\s(width|height)="\d+"', '', head)
