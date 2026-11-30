@@ -32,7 +32,7 @@ what cuts against it, with numbered sources.
 
 ## Rebuild it
 
-With Python 3.10 or newer and nothing else installed: `python3 build/argument_map/build_argument_map.py --check` builds the page
+With Python 3 and no other packages (tested with Python 3.14): `python3 build/argument_map/build_argument_map.py --check` builds the page
 and says whether it is the same, byte for byte, as `index.html`. `REPRODUCE.md` says what the build checks and what it takes as
 given.
 

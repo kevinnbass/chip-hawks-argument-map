@@ -4,8 +4,8 @@
 
 builds the page from `build/` and compares it with `index.html`; it ends "the page on disk is the same as a fresh build" or
 stops. Without `--check` it writes `index.html` and `build/argument_map/argument_map.cited.tsv` (the table of every reference,
-fact, saved copy and address); on these inputs both come out unchanged, so `git status` stays clean. Python 3.10 or newer, no
-packages.
+fact, saved copy and address); on these inputs both come out unchanged, so `git status` stays clean. Python 3, no packages
+(tested with Python 3.14, in a fresh clone).
 
 ## What the build checks
 
