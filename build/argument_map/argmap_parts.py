@@ -91,16 +91,116 @@ def _slope(pts):
     return sum((x - mx) * (y - my) for x, y in pts) / sum((x - mx) ** 2 for x, _ in pts) * 365.25
 
 
-def lag_fits():
-    """{(series, start): (low, high)} of fitted slopes across the ways of dating a match, rounded to 0.1 a year. Epoch AI's index: the
-    daily lag of recount 1 by six ways (the verdict's six: from January 2024 they give its narrowing of 0.5 to 2.5, asserted by the
-    build). LMArena: the monthly series both recounts agree on, by three ways."""
-    d0 = datetime.date(2023, 1, 1); out = {}
+def _epoch_ways():
+    """{way: [(day, lag)]}: the daily lag on Epoch AI's index by each of the six ways, from recount 1."""
     rows = list(csv.DictReader(open(LAGDIR / 'fig06_lag/recount_1/lag_daily.tsv', encoding='utf-8'), delimiter='\t'))
     num = lambda v: bool(re.fullmatch(r'-?\d+(\.\d+)?', v or ''))
     ep = {w: [(datetime.date.fromisoformat(r['as_of']), float(r['lag_months'])) for r in rows if r['definition'] == w and num(r['lag_months'])]
           for w in EPOCH_WAYS}
     assert all(len(v) > 1000 for v in ep.values()), {w: len(v) for w, v in ep.items()}
+    return ep
+
+
+def _months(first, last):
+    """The first day of every month from first to last, each (year, month)."""
+    (y, m), out = first, []
+    while (y, m) <= last:
+        out.append(datetime.date(y, m, 1)); y, m = (y, m + 1) if m < 12 else (y + 1, 1)
+    return out
+
+
+def _fit(pts, start, end=None):
+    """The straight-line slope, months a year, of (day, lag) points from start (to end)."""
+    d0 = datetime.date(2023, 1, 1)
+    return _slope([((d - d0).days, v) for d, v in pts if d >= start and (end is None or d <= end)])
+
+
+def epoch_starts():
+    """How far the direction on Epoch AI's index turns on the start: {start: (this page's rule, lowest and highest of the six ways)},
+    months a year to the last day, from R1's day and from the first of each month from February 2025 to January 2026."""
+    ep = _epoch_ways(); out = {}
+    for s in [R1_DAY] + _months((2025, 2), (2026, 1)):
+        v = {w: _fit(p, s) for w, p in ep.items()}
+        out[s.isoformat()] = (v['first threshold'], min(v.values()), max(v.values()))
+    return out
+
+
+def epoch_swing():
+    """Epoch AI's index by this page's rule: the highest lag, the lowest after it, and the last."""
+    p = _epoch_ways()['first threshold']; hi = max(p, key=lambda q: q[1])
+    return hi[1], min(v for d, v in p if d >= hi[0]), p[-1][1]
+
+
+def arena_starts():
+    """The lowest slope on LMArena by any of the three ways from the first of any month from October 2024 to January 2026."""
+    ag = list(csv.DictReader(open(LAGDIR / 'fig07_yardsticks/agreed_series.tsv', encoding='utf-8'), delimiter='\t'))
+    ser = {w: [(datetime.date.fromisoformat(r['as_of']), float(r['lag_months_recount_a'])) for r in ag if r['series'] == w] for w in ARENA_WAYS}
+    return min(_fit(p, s) for p in ser.values() for s in _months((2024, 10), (2026, 1)))
+
+
+def aa_starts():
+    """The highest slope on Artificial Analysis's archived leaderboard from the first of any month from March to December 2025."""
+    ag = list(csv.DictReader(open(LAGDIR / 'aa_archive/agreed_series.tsv', encoding='utf-8'), delimiter='\t'))
+    pts = [(datetime.date.fromisoformat(r['day']), float(r['lag_second'])) for r in ag]
+    starts = _months((2025, 3), (2025, 12))
+    assert all(sum(d >= s for d, _ in pts) >= 6 for s in starts), 'a start leaves fewer than six copies'
+    return max(_fit(pts, s) for s in starts)
+
+
+PROGRESS_WAYS = ('first_threshold', 'floor', 'nearest_score', 'linear_crossing', 'china_release_clock')
+
+
+def progress_fit():
+    """Artificial Analysis's Progress Index (Dec 1): the daily lag from Dec 18, 2023 to Nov 26, 2026, read from the scores in its page
+    as saved on Nov 26, 2026, by five ways, on which this page's two independent counts agree on every day
+    (data/aa_progress/agreed_series.tsv); and the two counts' fits without o1-preview, with the gaps in points
+    (data/aa_progress/sensitivity.tsv). Slopes are months a year, unrounded; first_threshold is this page's rule."""
+    rows = list(csv.DictReader(open(LAGDIR / 'aa_progress/agreed_series.tsv', encoding='utf-8'), delimiter='\t'))
+    ser = {w: [] for w in PROGRESS_WAYS}; num = lambda v: float(v) if v else None
+    for r in rows:
+        a, b = num(r['lag_months_first']), num(r['lag_months_second'])
+        assert (a is None) == (b is None) and (a is None or abs(a - b) <= 0.00011), r
+        if b is not None: ser[r['way']].append((datetime.date.fromisoformat(r['day']), b))
+    own = ser['first_threshold']
+    assert len(rows) == 5375 and len(own) == 1075 and own[-1][0] == datetime.date(2026, 11, 26), (len(rows), len(own))
+    rng = lambda start, end=None: (lambda v: (min(v), max(v)))([_fit(p, start, end) for p in ser.values()])
+    sens = list(csv.DictReader(open(LAGDIR / 'aa_progress/sensitivity.tsv', encoding='utf-8'), delimiter='\t'))
+    assert len(sens) == 12 and all(abs(float(r['first']) - float(r['second'])) <= 0.001 for r in sens), sens
+    val = lambda test, way: [float(r['second']) for r in sens if r['test'] == test and r['way'] == way][0]
+    full, without = 'all records, from 2025-01-20', 'without o1-preview, from 2025-01-20'
+    assert all(abs(_fit(ser[w], R1_DAY) - val(full, w)) <= 0.0006 for w in PROGRESS_WAYS), 'the sensitivity table is not of this series'
+    wo = [val(without, w) for w in PROGRESS_WAYS]
+    ft = [r for r in rows if r['way'] == 'first_threshold']; us = {}
+    for r in rows:
+        if r['way'] in ('first_threshold', 'floor') and r['match_model']: us[r['match_model']] = (r['match_date'], float(r['match_score']))
+    prev = max(v for k, v in us.items() if v[0] < us['o1-preview'][0])      # the American best before o1-preview, by date
+    since = [v for d, v in own if d >= R1_DAY]; lone = [r['day'] for r in ft if r['china_model'] == ft[0]['china_model']]
+    early = [p for p in ser.values() if p[0][0] <= datetime.date(2024, 1, 1)]
+    return dict(r1=rng(R1_DAY), own=_fit(own, R1_DAY), y2026=rng(datetime.date(2026, 1, 1)),
+                to_2025=rng(datetime.date(2024, 10, 1), datetime.date(2025, 12, 31)),
+                starts_max=max(_fit(p, s) for p in ser.values() for s in _months((2024, 10), (2026, 1))),
+                without=(min(wo), max(wo)), own_without=val(without, 'first_threshold'), jump=us['o1-preview'][1] - prev[1],
+                mean=sum(since) / len(since), last=own[-1][1], low=min(v for _, v in own), high=max(v for _, v in own),
+                over_year_to=max(d for d, v in own if v > 12).isoformat(), lone=(ft[0]['china_model'], lone[-1]),
+                from_2024=(min(_fit(p, datetime.date(2024, 1, 1)) for p in early), max(_fit(p, datetime.date(2024, 1, 1)) for p in early)),
+                n_2024=len(early), gap_r1=val('score gap in points, 2025-01-20', '-'), gap_now=val('score gap in points, 2026-11-26', '-'))
+
+
+def progress_drawn():
+    """The Progress Index's lag by this page's rule on the chart's days since July 2024 (the first of each month, and Nov 26, 2026):
+    how many days, and their mean to 0.1."""
+    rows = csv.DictReader(open(LAGDIR / 'aa_progress/agreed_series.tsv', encoding='utf-8'), delimiter='\t')
+    lag = {r['day']: float(r['lag_months_second']) for r in rows if r['way'] == 'first_threshold'}
+    days = [d.isoformat() for d in _months((2024, 7), (2026, 11))] + ['2026-11-26']
+    return len(days), round(sum(lag[d] for d in days) / len(days), 1)
+
+
+def lag_fits():
+    """{(series, start): (low, high)} of fitted slopes across the ways of dating a match, rounded to 0.1 a year. Epoch AI's index: the
+    daily lag of recount 1 by six ways (the verdict's six: from January 2024 they give its narrowing of 0.5 to 2.5, asserted by the
+    build). LMArena: the monthly series both recounts agree on, by three ways."""
+    d0 = datetime.date(2023, 1, 1); out = {}
+    ep = _epoch_ways()
     ag = list(csv.DictReader(open(LAGDIR / 'fig07_yardsticks/agreed_series.tsv', encoding='utf-8'), delimiter='\t'))
     ar = {w: [(datetime.date.fromisoformat(r['as_of']), float(r['lag_months_recount_a'])) for r in ag if r['series'] == w] for w in ARENA_WAYS}
     assert all(r['agree'] == 'yes' for r in ag if r['series'] in ('lmarena_as_published', 'lmarena_same_board', 'epoch'))
@@ -111,6 +211,49 @@ def lag_fits():
     low = min(v for d, v in ep['first threshold'] if d >= datetime.date(2024, 1, 1))
     assert low == min(v for d, v in ep['first threshold'] if d.isoformat() == R1_DAY.isoformat()), 'the lowest lag is not on R1\'s day'
     return out
+
+
+def own_rule_2026():
+    """The slope, in months a year, of the lag on Epoch AI's index by this page's own rule (first threshold) from Jan 1, 2026."""
+    d0 = datetime.date(2026, 1, 1)
+    rows = csv.DictReader(open(LAGDIR / 'fig06_lag/recount_1/lag_daily.tsv', encoding='utf-8'), delimiter='\t')
+    pts = [((datetime.date.fromisoformat(r['as_of']) - d0).days, float(r['lag_months'])) for r in rows
+           if r['definition'] == 'first threshold' and r['lag_months'] and r['as_of'] >= '2026-01-01']
+    assert len(pts) > 300, len(pts)
+    return round(_slope(pts), 1)
+
+
+def _agreed():
+    return [r for r in csv.DictReader(open(LAGDIR / 'fig07_yardsticks/agreed_series.tsv', encoding='utf-8'), delimiter='\t')
+            if r['lag_months_recount_a'] and r['lag_months_recount_b']]
+
+
+def over_a_year():
+    """The series (Epoch AI's and LMArena's three) whose lag passed 12 months at some point, by both recounts; stops when any
+    recounted series, or any of the daily ways on Epoch AI's index, reaches 24 months."""
+    ag = _agreed(); high = {}
+    for r in ag:
+        v = min(float(r['lag_months_recount_a']), float(r['lag_months_recount_b']))
+        high[r['series']] = max(high.get(r['series'], -99), v)
+        assert max(float(r['lag_months_recount_a']), float(r['lag_months_recount_b'])) < 24, r
+    for r in csv.DictReader(open(LAGDIR / 'fig06_lag/recount_1/lag_daily.tsv', encoding='utf-8'), delimiter='\t'):
+        assert not r['lag_months'] or float(r['lag_months']) < 24, r
+    assert set(ARENA_WAYS) <= set(high) and 'epoch' in high, sorted(high)
+    return sorted(s for s in ('epoch',) + ARENA_WAYS if high[s] > 12)
+
+
+def arena_leaders():
+    """The Chinese models level with or ahead of America's best on LMArena in any month since January 2024, by any of the three ways."""
+    ag = [r for r in _agreed() if r['series'] in ARENA_WAYS and r['as_of'] >= '2024-01-01']
+    assert len(ag) > 90, len(ag)
+    return {r['china_model'] for r in ag if min(float(r['lag_months_recount_a']), float(r['lag_months_recount_b'])) <= 0}
+
+
+def aa_months():
+    """How many archived copies of Artificial Analysis's page the recounts use, and the months of the span that have none."""
+    days = [r['day'] for r in csv.DictReader(open(LAGDIR / 'aa_archive/agreed_series.tsv', encoding='utf-8'), delimiter='\t')]
+    span = [f'{y}-{m:02d}' for y in range(2024, 2027) for m in range(1, 13) if min(days)[:7] <= f'{y}-{m:02d}' <= max(days)[:7]]
+    return len(days), [m for m in span if m not in {d[:7] for d in days}]
 
 
 def aa_fit():

@@ -1,0 +1,13 @@
+test	way	first	second
+all records, from 2025-01-20	first_threshold	-1.8170	-1.8170
+all records, from 2025-01-20	floor	-2.0185	-2.0185
+all records, from 2025-01-20	nearest_score	-1.6615	-1.6615
+all records, from 2025-01-20	linear_crossing	-1.8946	-1.8946
+all records, from 2025-01-20	china_release_clock	-1.4129	-1.4129
+without o1-preview, from 2025-01-20	first_threshold	-0.4437	-0.4437
+without o1-preview, from 2025-01-20	floor	-1.4136	-1.4136
+without o1-preview, from 2025-01-20	nearest_score	-1.6615	-1.6615
+without o1-preview, from 2025-01-20	linear_crossing	-1.2571	-1.2571
+without o1-preview, from 2025-01-20	china_release_clock	-0.0397	-0.0397
+score gap in points, 2025-01-20	-	19.081	19.081
+score gap in points, 2026-11-26	-	18.402	18.402

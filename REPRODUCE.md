@@ -12,7 +12,7 @@ fact, saved copy and address); on these inputs both come out unchanged, so `git 
 - Every `{{id}}` in the text names a fact in `build/argument_map/public_inputs/facts.tsv` or `build/argument_map/page_facts.tsv`.
 - Every quotation of 12 or more characters stands, word for word, in a passage of the saved copy of a source its passage cites
   (`public_inputs/windows.tsv`), and no quotation stops just where its source goes on with "but", "or", "although" and the like
-  (three read exceptions, named in the script). A planted false quotation and a planted cut quotation must be caught, or the build
+  (four read exceptions, named in the script). A planted false quotation and a planted cut quotation must be caught, or the build
   stops.
 - The numbers drawn in the charts are recomputed from the data files (the lag recounts under `build/data/`, Epoch AI's files and
   the chip tally under `public_inputs/`), and the page's own fits of the lag's direction are recomputed and asserted against the
@@ -28,5 +28,5 @@ fact, saved copy and address); on these inputs both come out unchanged, so `git 
   for the cut check the 100 characters after each place a quotation stands). Many sources are press pages that are not ours to
   publish whole.
 - Two figures of the project's series, embedded as built (`build/built/`); the map's own copy of the yardsticks chart, which adds
-  Artificial Analysis's archived pages (`build/argument_map/built/`); and the recounts of the model lag and the chip tally,
+  Artificial Analysis's archived pages and its Progress Index (`build/argument_map/built/`); and the recounts of the model lag and the chip tally,
   which other scripts of the project computed.

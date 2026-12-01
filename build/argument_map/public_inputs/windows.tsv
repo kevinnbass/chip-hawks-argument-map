@@ -49,8 +49,11 @@ adj-bottleneck-144	squash	computeisalsoakeyingredient,aspromisingideasneedtobede
 adj-cnrsi-142	squash	10to100timeslower
 adj-cnrsi-235	squash	carbondidnotcrossthatthreshold,sowecarriedforwardargonsevaluationresultsandthresholddeterminations.
 adj-cnrsi-318	squash	substantialperformancegains
+adj-convert-136	squash	thereissomeevidencethatopen-weightmodelstendtooptimizeonbenchmarksmoreaggressively,suggestingthatthegapbetweenopenandproprietarymodelscouldbeunderstated.
+adj-convert-136	squash	whichwasfundedbygoogledeepmind,andwrittenincollaborationwithresearchersfromtheiragisafety&alignmentteam.however,theeciisanindependentepochaiproductthatepochhasfullrightsover.
 adj-convert-31	squash	industrial-scale
 adj-convert-31	squash	groundlessandlegallyunsound
+adj-convert-42	squash	nearlyallleadingchinesemodelsareopen-weight,whilefrontierusmodelsremainclosed
 adj-convert-44	squash	whilenoisy,theus-chinagaphasgrownbyaround2.4monthsperyear
 adj-convert-44	squash	looksroughlyflatfromjanuary2026onwards
 adj-convert-44	squash	probablydontholdmodelsinternallyfornearlyaslong
@@ -65,7 +68,12 @@ adj-gapdata-102	squash	remainthedomainoffrontiermodelsfornow
 adj-gapdata-25	squash	haseffectivelyclosed
 adj-gapdata-25	squash	havetradedplacesatthetopofperformancerankingsmultipletimessinceearly2025
 adj-gapdata-314	squash	scoresdropsharply
+adj-gapdatac-197	squash	scoreslanguagemodelsreleasedsince2022ononescalethatstaysconsistentovertime.
+adj-gapdatac-197	squash	artificialanalysisprogressindex,overtime
+adj-gapdatac-197	squash	werecommendtheintelligenceindexforchoosingamodeltoday,andtheprogressindexv1forcomparingmodelsoverlongertimeperiods.
 adj-holdbackc-133	squash	forthisreason,afullcriticalcapabilityassessmentwasnotrequiredinlinewithourfsfandwecarryforwardourcapabilityevaluationresultsandt/ccldeterminationsfromgemini4argon,assummarizedintable3.1below.
+adj-lagaa-319	squash	butidothinkthepreviousindexwasflatteringtheopenweightmodelstoostrongly.
+adj-lagaa-41	squash	wedoprivatebenchmarkingforcompaniesthroughouttheaistackwhobuildaistuff.sonoonepaystobeonthewebsite.
 adj-modelsb-64	squash	suggestingwearenotexperiencingaself-sustainingacceleration
 adj-ns-sec-sx1ax2-wayback	squash	ouruseofaisystemshasalreadybeenacceleratingourresearchanddevelopment
 adj-ns-sec-sx1ax2-wayback	squash	basedonwhatweexpectfromfuturemodelsandouroverallrateofprogress,ratherthanonwhatwehaveobservedfromcurrentmodels
@@ -74,6 +82,7 @@ adj-opbiden-70	squash	thewindowforusingsuchcontrolsagainstchinaislikelybeginning
 adj-opbiden-85	squash	nopossibilityofpowerfulaisystems
 adj-opbiden-85	squash	stillsayyesunambiguously
 adj-opbiden-85	squash	wouldhavebeenmoreaggressive,faster
+adj-routes1-138	squash	theprogressindexv1fitsindividualtaskswithlogloss,usingonlyevaluationswerunourselves
 adj-smugglec-141	squash	thisdatasetisdeprecated
 adj-smugglec-141	squash	ourdatasetcoversanestimated10-20%ofexistingglobalaggregategpuclusterperformanceasofmarch2025.
 adj-smugglec-141	squash	roundedtoonesignificantfigure
@@ -144,6 +153,7 @@ cn-le03-uscc-2026-full	squash	largelykeptpacewithadvancesintheunitedstates
 cn-le03-uscc-2026-full	squash	keptchineseailabssuchasdeepseekbehindu.s.frontierlabs
 cn-tolerate-ifp	squash	wouldgain6.6months
 cn-tolerate-ifp	squash	thesegainswillcompound,andevenafewmonthsofaddedleadcouldbehighlymeaningfulbytheendof2027.attodaysrateofaiprogress,theextraleadcouldcreateacrucialdefensiveadvantageincapabilitiessuchascybersecurity.
+cn-tolerate-ifp	squash	thegapismodestlywideningovertime
 cn-tolerate-ifp	squash	whichmightbelikelygivenusaicompaniesareincreasinglyusingtheircomputeadvantagetoautomateair&d
 cn-tolerate-ifp	squash	akeylimitation
 cn-tolerate-ifp	squash	shouldnotbetakenasarobustvalidation
@@ -156,6 +166,7 @@ ea-ln-hfa12b-29	squash	couldbetheequivalentofanarmyofworldwariimarinesfacinganar
 ea-ln-r7c05b-17	squash	thatthegapbetweentheinternallydeployedfrontierandthepublicfrontiertrendisapproximately66days
 ea-ln-r7k06-70	squash	veryimportantfordemocraciestomaintaintheircompetitiveadvantageinaioverauthoritariancountries
 ea-ln-r7w48b-59	squash	onasimpleextrapolationofcurrenttrends,mostlyusingcompany-reportedmetrics,aicouldtakeovermostair&dtasksby2027-2028
+g3-cg-y2026	squash	organization_name:[chinatalk]
 man-ms2-hs-048	squash	tobuildaleadfortheunitedstates.andthento,ifyoudlike,spendthatleadonsafety
 mp-c-adeed8c7e5	squash	mostlytotheoutcomesoflongtermresearchandcomputeinvestments,andonlyinasmallerparttoautomation
 ms-ag-amodei-adolescence	squash	smarterthananobelprizewinneracrossmostrelevantfields
@@ -316,12 +327,16 @@ adj-bottleneck-144	spaced	compute is also a key ingredient, as promising ideas n
 adj-cnrsi-142	spaced	10 to 100 times lower than it was before, as shown in the chart below. this adds to the impact of our preserved thinking 
 adj-cnrsi-142	spaced	10 to 100 times lower than it was before, as shown in the chart below. this adds to the impact of our preserved thinking 
 adj-cnrsi-318	spaced	substantial performance gains attributable to pure rl training. these findings suggest that the effectiveness of reinforcement le
+adj-convert-136	spaced	some evidence that open-weight models tend to optimize on benchmarks more aggressively, suggesting that the gap between open and proprietary models could be understated. why isn't my model included? we strive to cover as many models as possible, with particular focus 
+adj-convert-136	spaced	some evidence that open-weight models tend to optimize on benchmarks more aggressively, suggesting that the gap between open and proprietary models could be understated. why isn't my model included? we strive to cover as many models as possible, with particular focus 
 adj-convert-31	spaced	"industrial-scale"" knowledge distillation campaigns to acquire the capabilities of u.s. frontier models and proposing"
 adj-convert-31	spaced	"industrial-scale"" distillation campaigns targeting u.s. models is groundless and legally unsound. this move politicizes and weaponizes distillation, a normal technical and commercial issue in the "
 adj-convert-31	spaced	"industrial-scale"" distillation campaigns, smearing an industry-wide practice as an attack. this reflects both the an"
 adj-convert-31	spaced	"industrial-scale"" knowledge distillation campaigns to acquire the capabilities of u.s. frontier models and proposing"
 adj-convert-31	spaced	"industrial-scale"" distillation campaigns targeting u.s. models is groundless and legally unsound. this move politicizes and weaponizes distillation, a normal technical and commercial issue in the "
 adj-convert-31	spaced	"industrial-scale"" distillation campaigns, smearing an industry-wide practice as an attack. this reflects both the an"
+adj-convert-42	spaced	nearly all leading chinese models are open-weight, while frontier us models remain closed. epoch's work is free to use, distribute, and reproduce provided the source and authors are credite
+adj-convert-42	spaced	nearly all leading chinese models are open-weight, while frontier us models remain closed. epoch's work is free to use, distribute, and reproduce provided the source and authors are credite
 adj-convert-44	spaced	"while noisy, the us-china gap has grown by around 2.4 months per year. inspired by epoch ai's "" chinese ai models have lagged the us frontier by 7 months on average sinc"
 adj-convert-44	spaced	looks roughly flat from january 2026 onwards. this does not mean the capabilities gap is also flat. ai progress seems to be accelerating . a mon
 adj-convert-44	spaced	probably don't hold models internally for nearly as long. chinese models are less capable and less likely to cause safety-focused delays compared to mythos 
@@ -342,6 +357,11 @@ adj-gapdata-25	spaced	has effectively closed. u.s. and chinese models have trade
 adj-gapdata-314	spaced	scores drop sharply under maxxbench task modifications: by 13.3 percentage points for deepseek v4.1 flash and 15.8 for 
 adj-gapdata-314	spaced	scores drop sharply under maxxbench task modifications: by 13.3 percentage points for deepseek v4.1 flash and 15.8 for 
 adj-gapdata-314	spaced	scores drop sharply under maxxbench task modifications: by 13.3 percentage points for deepseek v4.1 flash and 15.8 for 
+adj-gapdatac-197	spaced	scores language models released since 2022 on one scale that stays consistent over time. see how each lab's frontier has moved. artificial analysis progress index v1 the artificial analys
+adj-gapdatac-197	spaced	scores language models released since 2022 on one scale that stays consistent over time. score artificial analysis progress index, over time how it works the progress index v1 complements
+adj-gapdatac-197	spaced	scores language models released since 2022 on one scale that stays consistent over time. methodology score how it works example tasks score artificial analysis progress index, over time a
+adj-lagaa-41	spaced	no one pays to be on the website. we've been very clear about that from the very start because there's no use doing what we do unles
+adj-lagaa-41	spaced	no one pays to be on the website. we've been very clear about that from the very start because there's no use doing what we do unles
 adj-modelsb-64	spaced	suggesting we are not experiencing a self-sustaining acceleration. nonetheless, there is ample evidence that this return is not constant and has been increasing of l
 adj-ns-sec-sx1ax2-wayback	spaced	our use of ai systems has already been accelerating our research and development, and our internal estimates indicate that we may experience a further increase in the rate of progr
 adj-ns-sec-sx1ax2-wayback	spaced	based on what we expect from future models and our overall rate of progress, rather than on what we have observed from current models. we continue to assess the underlying data. we are also evaluating the implications of meeting the 
@@ -352,6 +372,8 @@ adj-opbiden-85	spaced	no possibility of powerful ai systems, would you control a
 adj-opbiden-85	spaced	would have been more aggressive, faster, almost across the board on these things because i had such a deep conviction in how much ai was go
 adj-opbiden-85	spaced	no possibility of powerful ai systems, would you control advanced computing chips to china? i would still say yes unambiguously, because i think it's better for the united states to have an advantage in the areas i just describ
 adj-opbiden-85	spaced	would have been more aggressive, faster, almost across the board on these things because i had such a deep conviction in how much ai was go
+adj-routes1-138	spaced	using only evaluations we run ourselves input data the progress index v1 uses each model's available results on the benchmarks we publish r
+adj-routes1-138	spaced	using only evaluations we run ourselves input data the progress index v1 uses each model's available results on the benchmarks we publish r
 adj-smugglec-141	spaced	this dataset is deprecated. for data on site-level infrastructure, users, and satellite analysis, explore the ai data centers 
 adj-smugglec-141	spaced	an estimated 10-20% of existing global aggregate gpu cluster performance as of march 2025. planned systems are subject to changes and inherently lower confidence. while coverage varies acro
 adj-smugglec-141	spaced	rounded to one significant figure and names and links removed. this dataset is free to use, distribute, and reproduce, provided the s
@@ -466,10 +488,12 @@ cn-le03-uscc-2026-full	spaced	largely kept pace with advances in the united stat
 cn-le03-uscc-2026-full	spaced	kept chinese ai labs such as deepseek behind u.s. frontier labs by restricting their access to these chips and hampering chinese firms' ability to manufacture them
 cn-tolerate-ifp	spaced	would gain 6.6 months of additional lead for the us. for reference, in an extreme hypothetical, where china's ai compute 
 cn-tolerate-ifp	spaced	these gains will compound, and even a few months of added lead could be highly meaningful by the end of 2027. at today's rate of ai progress, the extra lead could create a crucial defensive advantage in capabilities such as cybersecurity. it would also allow the us government more time to evaluate and respond to national security risks
+cn-tolerate-ifp	spaced	the gap is modestly widening over time. the gap between the china and us trendlines as of the most recent data points implies a lag of rou
 cn-tolerate-ifp	spaced	which might be likely given us ai companies are increasingly using their compute advantage to automate ai r&d), this model would misstate how sensitive the lead is to relative compute access. we treat this as a key limitation. we then assume that the us lead is reduced by a share (s) that china recaptures through distillati
 cn-tolerate-ifp	spaced	should not be taken as a robust validation, given that deepseek's experimental conditions likely do not mirror current typical conditions for 
 cn-tolerate-ifp	spaced	would gain 6.6 months of additional lead for the us. for reference, in an extreme hypothetical, where china's ai compute 
 cn-tolerate-ifp	spaced	these gains will compound, and even a few months of added lead could be highly meaningful by the end of 2027. at today's rate of ai progress, the extra lead could create a crucial defensive advantage in capabilities such as cybersecurity. it would also allow the us government more time to evaluate and respond to national security risks
+cn-tolerate-ifp	spaced	the gap is modestly widening over time. the gap between the china and us trendlines as of the most recent data points implies a lag of rou
 cn-tolerate-ifp	spaced	which might be likely given us ai companies are increasingly using their compute advantage to automate ai r&d), this model would misstate how sensitive the lead is to relative compute access. we treat this as a key limitation. we then assume that the us lead is reduced by a share (s) that china recaptures through distillati
 cn-tolerate-ifp	spaced	should not be taken as a robust validation, given that deepseek's experimental conditions likely do not mirror current typical conditions for 
 ea-ag-quoted-3	spaced	has not accepted funding from ai companies, though we make use of significant free tokens, which we use for evaluations, research, and engineering, as noted above. independent funding has b
