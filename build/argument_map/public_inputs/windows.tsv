@@ -7,6 +7,7 @@ adj-argmapxo-p01	squash	ithinkthis(1.4x)isabetterestimateofthenewslopethanmetrs1
 adj-automation-10	squash	peoplecameupwithalltheideastheynamed,andmodelshelpedimplementthem
 adj-automation-111	squash	nosignificantend-to-endaccelerationofair&d
 adj-automation-111	squash	currentlynosignificantend-to-endaccelerationofair&d,ai-drivenorotherwise
+adj-automation-111	squash	somecomponentsofair&darebeingautomated
 adj-automation-111	squash	is0.091gcipointspermonth
 adj-automation-111	squash	is0.118[0.053,0.171]gcipointspermonth
 adj-automation-111	squash	0.097[0.079,0.116]before
@@ -29,15 +30,21 @@ adj-automation-32	squash	0.78xforalibaba
 adj-automation-32	squash	0.57xforgoogledeepmind
 adj-automation-32	squash	poolingalldevelopersgives0.93x
 adj-automation-68	squash	asunambiguousrejects
+adj-automation-68	squash	thisworkwasfundedbycoefficientgiving,schmidtsciences
 adj-automation-80	squash	analgorithmsefficiencygainsaretiedtocomputescale
 adj-automationb-47	squash	nominallybelowthe2xthresholdsetinourrsp
 adj-automationb-47	squash	itdoesnotseemclosetobeingabletosubstituteforourresearchscientistsandresearchengineers,especiallyrelativelyseniorones
 adj-automationb-47	squash	about1.88x
 adj-automationb-47	squash	1.62x-2.28x
+adj-automationb-47	squash	32of100refitsreach2xormore
 adj-automationb-47	squash	variesconsiderablydependingonwhichbenchmarksandmodelsnapshotsareincludedinthefit
+adj-automationb-55	squash	aiagentshaveautonomouslycompletedcodingtasksestimatedtotakehumanengineersseveralweeks
 adj-automationb-55	squash	nosinglesystemhasclosedtheloopforanend-to-endautomatedairesearchpipeline,butcomponentsofthelooparestartingtocomeintoexistence
 adj-automationb-55	squash	nodisclosedsystemsetsitsownresearchagenda,sustainsopen-endedresearchoverweeks,ordesignsitsownsuccessors
+adj-bottleneck-137	squash	theestimatedmodelproducesanaccelerationofabout1.8times,closetotheobserved1.9times,withoutanychangeinresearcheffectiveness
+adj-bottleneck-137	squash	withonlysixobservationstoestimatethreeparametersthisisabitheroic,butstillworthconsideringgiventheinferencesdrawninthereport.onthistestthemodelunder-predictswhatfollowed:thesurgeininputsaccountsforatbesthalfoftheacceleration.
 adj-bottleneck-137	squash	aone-timestepratherthanacontinuingacceleration
+adj-bottleneck-137	squash	theaccelerationsinceoctober2025combinesfasterinputgrowthwithaone-timestepinresearcheffectiveness.
 adj-bottleneck-144	squash	computeisalsoakeyingredient,aspromisingideasneedtobede-riskedatscale
 adj-cnrsi-142	squash	10to100timeslower
 adj-cnrsi-235	squash	carbondidnotcrossthatthreshold,sowecarriedforwardargonsevaluationresultsandthresholddeterminations.
@@ -46,6 +53,7 @@ adj-convert-31	squash	industrial-scale
 adj-convert-31	squash	groundlessandlegallyunsound
 adj-convert-44	squash	whilenoisy,theus-chinagaphasgrownbyaround2.4monthsperyear
 adj-convert-44	squash	looksroughlyflatfromjanuary2026onwards
+adj-convert-44	squash	probablydontholdmodelsinternallyfornearlyaslong
 adj-convert-47	squash	anarrowergapthanthe6to10monthswemeasuredthroughmostof2025
 adj-convert-70	squash	mainlyaffectsseverity,notregimeincidence
 adj-convert-92	squash	somedecisiveadvantages
@@ -83,7 +91,7 @@ art-own-amodei-on-deepseek-and-export-controls	squash	mostlikelytohappenin2026-2
 art-own-amodei-on-deepseek-and-export-controls	squash	itsunclearwhethertheunipolarworldwilllast,buttheresatleastthepossibilitythat,becauseaisystemscaneventuallyhelpmakeevensmarteraisystems,atemporaryleadcouldbeparlayedintoadurableadvantage
 art-own-amodei-we-must-pace-the-frontier	squash	sinceroughlythissummer,aihasbeenadvancingdrasticallyfaster,drivenprimarilybyaisgrowingabilitytobuildthenextgenerationofai
 art-own-amodei-we-must-pace-the-frontier	squash	ifweexecutethesemeasureswell,ibelievetheywouldslowchinasprogressenoughtowidenamericasleadsignificantlyoverthenext3-5years-thewindowwhenaibecomesgeopoliticallymostimportant
-art-own-anthropic-2028-ai-leadership	squash	theirtalent,theirknackforexploitingloopholesaroundtheseexportcontrols,andtheirlarge-scaledistillationattacks
+art-own-anthropic-2028-ai-leadership	squash	haveonlybuiltmodelscloseinintelligencetoamericasbecauseoftheirtalent,theirknackforexploitingloopholesaroundtheseexportcontrols,andtheirlarge-scaledistillationattacks
 art-own-anthropic-2028-ai-leadership	squash	inthispost,wepresenttwoscenariosforwhattheworldmightlooklikein2028,whenweexpecttransformativeaisystemstohavearrived.
 art-own-anthropic-2028-ai-leadership	squash	aifirmsinchinahavequicklytakenadvantage-catchinguptothefrontierandevenovertakingamerica
 art-own-anthropic-2028-ai-leadership	squash	onmodelintelligence,ailabsinthepeoplesrepublicofchina(prc),underthejurisdictionandcontrolofthechinesecommunistparty(ccp),arenotfarbehind
@@ -105,6 +113,7 @@ art-own-anthropic-2028-ai-leadership	squash	computeadvantagecompoundsintoalgorit
 art-own-anthropic-2028-ai-leadership	squash	atleastseveralmonths
 art-own-anthropic-2028-ai-leadership	squash	arenecessarilyuncertain
 art-own-anthropic-2028-ai-leadership	squash	twoworkarounds
+art-own-anthropic-2028-ai-leadership	squash	astoolstoacceleratetheirownair&d
 art-own-anthropic-2028-ai-leadership	squash	createthousandsoffraudulentaccountstocircumventaccesscontrolsonusaimodelsandsystematicallyharvesttheiroutputs
 art-own-anthropic-2028-ai-leadership	squash	until2029or2030
 art-own-anthropic-2028-ai-leadership	squash	onlyafewmonthsbehindusmodels
@@ -124,6 +133,7 @@ art-own-metr-1105-anthropic-rd-acceleration	squash	signsoflife
 art-own-metr-1105-anthropic-rd-acceleration	squash	couldoccursoon,althoughwithsubstantialvariationinmaturitydependingonthearea
 art-own-metr-1105-anthropic-rd-acceleration	squash	onlyaccountsforuncertaintyintheaeciscoresforeachmodel,anddoesnotincludesamplinguncertaintyoverwhichmodelsareincludedinthefit
 art-own-metr-1105-anthropic-rd-acceleration	squash	1.4xismoreaccurate
+art-own-metr-1105-anthropic-rd-acceleration	squash	newinternalmodelsmakeapermanentslopechangelookmoreplausiblethanaone-timejumpatmythospreview
 art-own-metr-1105-anthropic-rd-acceleration	squash	theyreceivedanofferanddeclinedit
 art-own-metr-261105-rd-section-anthropic-risk-report-review	squash	itisplausiblethisthresholdwascrossedbyjuly15th
 art-own-metr-261105-rd-section-anthropic-risk-report-review	squash	mostrelevantresearchersatmetrandanthropicleantowardthethresholdnothavingbeencrossedonjuly15th
@@ -158,10 +168,11 @@ ms-ag-amodei-loving-grace	squash	ithinkitcouldcomeasearlyas2026,thoughthereareal
 ms-ag-amodei-loving-grace	squash	intelligencemaybeverypowerful,butitisntmagicfairydust
 ms-ag-amodei-loving-grace	squash	thisseemsequallyimplausibletome
 ms-gf-livepress-356	squash	asobtainingtrainingdatafromanthropicsandopenaismodelshasbecomeincreasinglydifficult,moonshothasbegundistillingfrommodelsdevelopedbygoogleandmeta,whoselatestreleaseshavemadethemattractivesourcesoftrainingdata,thepersonadded.
-tb-r4c-r6g03-16	squash	themedianexpertexpectsthisgaptonarrowtofivepointsbytheendof2030andtozerobytheendof2040
+tb-r4c-r6g03-16	squash	atthetimethissurveywaspublished(january2026),thetopchinesemodelslagbehindu.s.modelsbyninepointsontheepochcapabilitiesindex.atthetimeofwriting(february2026),thisgapissixpoints.themedianexpertexpectsthisgaptonarrowtofivepointsbytheendof2030andtozerobytheendof2040
 tb-r4c-r6g15b-7	squash	wethinkthatcurrentpublicevidenceisinsufficienttoruleoutdrasticair&daccelerationinthenextcoupleofyears
 tb-r4c-r6g15b-7	squash	whichrequirechoicesintheabsenceofclearempiricalfeedback,aiagentsappeartohaveworsejudgmentthanhumanexperts
 tb-r4c-r6g15b-7	squash	currentpublicfrontiermodelshaveanestimatedtimehorizonofupto27hoursontheverifiablesubsetofourth2tasks
+tb-r4c-r6g15b-7	squash	opus5.5solves77%ofmediumtolargeprogramsthatwouldtakehumanexpertsweekstomonthstodoontheirown
 tb-r4c-r6g15b-7	squash	moderateevidenceagainstageneraldecelerationinmodelcapabilitiesandweaktomoderateevidenceagainstageneralaccelerationoverallthemodelswetested
 tb-r4c-r6g15b-7	squash	slopechangeof1.10x(95%ci0.59-1.91)
 tb-r4c-r6g15b-7	squash	slopechangeof1.26x(95%ci0.66-2.16)
@@ -187,7 +198,7 @@ adj-argmapxo-p01	spaced	"a better estimate of the new slope than metr's 1.9x est
 adj-automation-10	spaced	people came up with all the ideas they named, and models helped implement them. pretraining researchers likewise attributed the ideas they identified for gpt-6 astra entirely to 
 adj-automation-10	spaced	people came up with all the ideas they named, and models helped implement them. pretraining researchers likewise attributed the ideas they identified for gpt-6 astra entirely to 
 adj-automation-111	spaced	no significant end-to-end acceleration of ai r&d.................74 3.4.2.3 finding 2: some components of ai r&d are getting automated, but humans r
-adj-automation-111	spaced	currently no significant end-to-end acceleration of ai r&d, ai-driven or otherwise; and that while some components of ai r&d are being automated and there have been many examples of 
+adj-automation-111	spaced	currently no significant end-to-end acceleration of ai r&d, ai-driven or otherwise; and that while some components of ai r&d are being automated and there have been many examples of ai-driven breakthroughs and optimizations, we are far from ful
 adj-automation-111	spaced	no significant end-to-end acceleration of ai r&d we operationalize end-to-end acceleration as the rate at which gemini's frontier capabilities impro
 adj-automation-111	spaced	not a substantial or statistically significant increase. gemini 4 argon is above trend in both projections (with or without a slope breakpoint) - we suspec
 adj-automation-111	spaced	increasing automation across the board, but humans remain substantially involved. below we present some of our findings. 76 production code: most production code at gdm is now >75% ai-written, and the fraction of pull requests where >98% of the code is ai-written is increasing steadily. (we
@@ -293,8 +304,14 @@ adj-automation-80	spaced	an algorithm's efficiency gains are tied to compute sca
 adj-automationb-47	spaced	it does not seem close to being able to substitute for our research scientists and research engineers, especially relatively senior ones. section 2.3.3 discusses patterns of behavior where claude mythos 5.2 falls short of what we would 
 adj-automationb-47	spaced	varies considerably depending on which benchmarks and model snapshots are included in the fit. in this system card, we adopt the same date convention used in metr's independent assessment of ai
 adj-automationb-55	spaced	no single system has closed the loop for an end-to-end automated ai research pipeline, but components of the loop are starting to come into existence. across the labs, ai systems write much of the code, contribute validated algorithmic improvements,
+adj-bottleneck-137	spaced	a bit heroic, but still worth considering given the inferences drawn in the report. on this test the model under-predicts what followed: the 
+adj-bottleneck-137	spaced	at best half of the acceleration. a model with a break estimates a one-time step of 1.4 to 2.3 times in research
 adj-bottleneck-137	spaced	a one-time step rather than a continuing acceleration (appendix f8). this may be consistent with, for example, the introduction of coding agents. in shor
+adj-bottleneck-137	spaced	combines faster input growth with a one-time step in research effectiveness. 3. a more general model of what ai can do this section is advanced material with some more math in
+adj-bottleneck-137	spaced	a bit heroic, but still worth considering given the inferences drawn in the report. on this test the model under-predicts what followed: the 
+adj-bottleneck-137	spaced	at best half of the acceleration. a model with a break estimates a one-time step of 1.4 to 2.3 times in research
 adj-bottleneck-137	spaced	a one-time step rather than a continuing acceleration (appendix f8). this may be consistent with, for example, the introduction of coding agents. in shor
+adj-bottleneck-137	spaced	combines faster input growth with a one-time step in research effectiveness. 3. a more general model of what ai can do this section is advanced material with some more math in
 adj-bottleneck-144	spaced	compute is also a key ingredient, as promising ideas need to be de-risked at scale. our best estimates of the elasticity of progress to researcher output, combined with the observed 
 adj-cnrsi-142	spaced	10 to 100 times lower than it was before, as shown in the chart below. this adds to the impact of our preserved thinking 
 adj-cnrsi-142	spaced	10 to 100 times lower than it was before, as shown in the chart below. this adds to the impact of our preserved thinking 
@@ -307,8 +324,10 @@ adj-convert-31	spaced	"industrial-scale"" distillation campaigns targeting u.s. 
 adj-convert-31	spaced	"industrial-scale"" distillation campaigns, smearing an industry-wide practice as an attack. this reflects both the an"
 adj-convert-44	spaced	"while noisy, the us-china gap has grown by around 2.4 months per year. inspired by epoch ai's "" chinese ai models have lagged the us frontier by 7 months on average sinc"
 adj-convert-44	spaced	looks roughly flat from january 2026 onwards. this does not mean the capabilities gap is also flat. ai progress seems to be accelerating . a mon
+adj-convert-44	spaced	probably don't hold models internally for nearly as long. chinese models are less capable and less likely to cause safety-focused delays compared to mythos 
 adj-convert-44	spaced	"while noisy, the us-china gap has grown by around 2.4 months per year. inspired by epoch ai's "" chinese ai models have lagged the us frontier by 7 months on average sinc"
 adj-convert-44	spaced	looks roughly flat from january 2026 onwards. this does not mean the capabilities gap is also flat. ai progress seems to be accelerating . a mon
+adj-convert-44	spaced	probably don't hold models internally for nearly as long. chinese models are less capable and less likely to cause safety-focused delays compared to mythos 
 adj-convert-47	spaced	a narrower gap than the 6 to 10 months we measured through most of 2025. aisi has tracked the cyber capabilities of frontier ai models since 2023. on our evaluations, the 
 adj-convert-47	spaced	a narrower gap than the 6 to 10 months we measured through most of 2025. - jul 17, 2026 aisi has tracked the cyber capabilities of frontier ai models since 2023. on our ev
 adj-convert-70	spaced	mainly affects severity, not regime incidence. as the head start period lengthens, the dea-100 share rises and the conditional probability of a d
@@ -363,7 +382,7 @@ art-own-amodei-we-must-pace-the-frontier	spaced	since roughly this summer, ai ha
 art-own-amodei-we-must-pace-the-frontier	spaced	if we execute these measures well, i believe they would slow china's progress enough to widen america's lead significantly over the next 3-5 years - the window when ai becomes geopolitically most important. some may believe these measures make it more difficult to cooperate with china, but i believe the 
 art-own-amodei-we-must-pace-the-frontier	spaced	since roughly this summer, ai has been advancing drastically faster, driven primarily by ai's growing ability to build the next generation of ai. this dynamic is called recursive self-improvement, and it is starting to happen across the industr
 art-own-amodei-we-must-pace-the-frontier	spaced	if we execute these measures well, i believe they would slow china's progress enough to widen america's lead significantly over the next 3-5 years - the window when ai becomes geopolitically most important. some may believe these measures make it more difficult to cooperate with china, but i believe the 
-art-own-anthropic-2028-ai-leadership	spaced	their talent, their knack for exploiting loopholes around these export controls, and their large-scale distillation attacks that illicitly extract the innovations of american companies. in this post, we present two scenarios for what the world might look like in 2028, when we expect transformative ai systems to have arrived. in the first scenario, america has successfully defended its compute advantage. policymakers have 
+art-own-anthropic-2028-ai-leadership	spaced	have only built models close in intelligence to america's because of their talent, their knack for exploiting loopholes around these export controls, and their large-scale distillation attacks that illicitly extract the innovations of american companies. in this post, we present two scenarios for what the world might look like in 2028, when we expect transformative ai systems to have arrived. in the first scenario, america has successfully defended its compute advantage. policymakers have 
 art-own-anthropic-2028-ai-leadership	spaced	distillation attacks, and further accelerate democracies' adoption of ai. in this world, democracies set the rules and n
 art-own-anthropic-2028-ai-leadership	spaced	ai firms in china have quickly taken advantage-catching up to the frontier and even overtaking america. in this world, ai norms and rules are shaped by authoritarian regimes, and the best models enable 
 art-own-anthropic-2028-ai-leadership	spaced	on model intelligence, ai labs in the people's republic of china (prc), under the jurisdiction and control of the chinese communist party (ccp), are not far behind. we focus on the ccp as it is the regime that is most able to use frontier ai to cement authoritari
@@ -375,7 +394,7 @@ art-own-anthropic-2028-ai-leadership	spaced	the compute gap appears to be wideni
 art-own-anthropic-2028-ai-leadership	spaced	would have had all the ingredients to develop ai at par or superior to america's. some observers worry that constraining access to compute will force ai labs in china to innovate o
 art-own-anthropic-2028-ai-leadership	spaced	while prc labs are innovating, these innovations are so far not sufficient to overcome their compute deficit. algorithmic improvements are both a function and a multiplier of compute, not a substitute for it , and discovering those advances is itself a compute-intensive process: more compute enables labs to run more experiments, which enables labs to discover more algorithmic improvements. as frontier models increasingly conduct ai r&d themselves, that loop will tighten further, and frontier models will help build their own successors. in short, compute advantage compounds into algorithmic advantage, and from there into a durable lead in ai itself. today, us frontier systems are estimated to be at least several months ahead of the top models from prc ai labs on intelligence, though these estimates are necessarily uncertain. despite the attention paid to open-weight models from china, their enterprise adoption lags closed
 art-own-anthropic-2028-ai-leadership	spaced	two workarounds: illicit and evasive compute access , by smuggling ai chips directly into china and accessing offsh
-art-own-anthropic-2028-ai-leadership	spaced	distillation attacks on us frontier models and use those same models as tools to accelerate their own ai r&d. china's ev
+art-own-anthropic-2028-ai-leadership	spaced	distillation attacks on us frontier models and use those same models as tools to accelerate their own ai r&d. china's evasion of us export controls is an open secret. for example, federal prosecutors charged 
 art-own-anthropic-2028-ai-leadership	spaced	distillation attacks, in which china-based labs create thousands of fraudulent accounts to circumvent access controls on us ai models and systematically harvest their outputs to replicate frontier capabilities, are another illicit technique used by prc labs to catch up to t
 art-own-anthropic-2028-ai-leadership	spaced	distillation attacks. ai experts in china openly acknowledge distillation attacks' scale and importance to china's ai development. a recent article in a state-owned media outlet des
 art-own-anthropic-2028-ai-leadership	spaced	"distillation attacks on us models as the ""back door"" china's ai labs depend on as a core part of their business model. a"
@@ -388,7 +407,7 @@ art-own-anthropic-2028-ai-leadership	spaced	continued access to us frontier ai f
 art-own-anthropic-2028-ai-leadership	spaced	distillation attacks, as ai labs in china still require a minimum threshold of compute to illicitly distill effectively.
 art-own-anthropic-2028-ai-leadership	spaced	distillation attacks. policymakers in congress and the executive branch can continue to support policy actions to punish
 art-own-anthropic-2028-ai-leadership	spaced	distillation attacks from prc labs, while also taking steps to facilitate us labs' ability to detect and prevent distillation attacks on its own. these could include a legislative clarification that distillation attacks are illegal, and efforts to facilitate threat intel and technical sharing between peer american lab
-art-own-anthropic-2028-ai-leadership	spaced	their talent, their knack for exploiting loopholes around these export controls, and their large-scale distillation attacks that illicitly extract the innovations of american companies. in this post, we present two scenarios for what the world might look like in 2028, when we expect transformative ai systems to have arrived. in the first scenario, america has successfully defended its compute advantage. policymakers have 
+art-own-anthropic-2028-ai-leadership	spaced	have only built models close in intelligence to america's because of their talent, their knack for exploiting loopholes around these export controls, and their large-scale distillation attacks that illicitly extract the innovations of american companies. in this post, we present two scenarios for what the world might look like in 2028, when we expect transformative ai systems to have arrived. in the first scenario, america has successfully defended its compute advantage. policymakers have 
 art-own-anthropic-2028-ai-leadership	spaced	distillation attacks, and further accelerate democracies' adoption of ai. in this world, democracies set the rules and n
 art-own-anthropic-2028-ai-leadership	spaced	ai firms in china have quickly taken advantage-catching up to the frontier and even overtaking america. in this world, ai norms and rules are shaped by authoritarian regimes, and the best models enable 
 art-own-anthropic-2028-ai-leadership	spaced	on model intelligence, ai labs in the people's republic of china (prc), under the jurisdiction and control of the chinese communist party (ccp), are not far behind. we focus on the ccp as it is the regime that is most able to use frontier ai to cement authoritari
@@ -400,7 +419,7 @@ art-own-anthropic-2028-ai-leadership	spaced	the compute gap appears to be wideni
 art-own-anthropic-2028-ai-leadership	spaced	would have had all the ingredients to develop ai at par or superior to america's. some observers worry that constraining access to compute will force ai labs in china to innovate o
 art-own-anthropic-2028-ai-leadership	spaced	while prc labs are innovating, these innovations are so far not sufficient to overcome their compute deficit. algorithmic improvements are both a function and a multiplier of compute, not a substitute for it , and discovering those advances is itself a compute-intensive process: more compute enables labs to run more experiments, which enables labs to discover more algorithmic improvements. as frontier models increasingly conduct ai r&d themselves, that loop will tighten further, and frontier models will help build their own successors. in short, compute advantage compounds into algorithmic advantage, and from there into a durable lead in ai itself. today, us frontier systems are estimated to be at least several months ahead of the top models from prc ai labs on intelligence, though these estimates are necessarily uncertain. despite the attention paid to open-weight models from china, their enterprise adoption lags closed
 art-own-anthropic-2028-ai-leadership	spaced	two workarounds: illicit and evasive compute access , by smuggling ai chips directly into china and accessing offsh
-art-own-anthropic-2028-ai-leadership	spaced	distillation attacks on us frontier models and use those same models as tools to accelerate their own ai r&d. china's ev
+art-own-anthropic-2028-ai-leadership	spaced	distillation attacks on us frontier models and use those same models as tools to accelerate their own ai r&d. china's evasion of us export controls is an open secret. for example, federal prosecutors charged 
 art-own-anthropic-2028-ai-leadership	spaced	distillation attacks, in which china-based labs create thousands of fraudulent accounts to circumvent access controls on us ai models and systematically harvest their outputs to replicate frontier capabilities, are another illicit technique used by prc labs to catch up to t
 art-own-anthropic-2028-ai-leadership	spaced	distillation attacks. ai experts in china openly acknowledge distillation attacks' scale and importance to china's ai development. a recent article in a state-owned media outlet des
 art-own-anthropic-2028-ai-leadership	spaced	"distillation attacks on us models as the ""back door"" china's ai labs depend on as a core part of their business model. a"
@@ -424,6 +443,7 @@ art-own-metr-1105-anthropic-rd-acceleration	spaced	"we understand that ai is not
 art-own-metr-1105-anthropic-rd-acceleration	spaced	"signs of life,"" discussed below. it is possible that automation is close, and leads to very rapid acceleration on"
 art-own-metr-1105-anthropic-rd-acceleration	spaced	only accounts for uncertainty in the aeci scores for each model, and does not include sampling uncertainty over which models are included in the fit. we estimate a learned breakpoint in the trend, though we exogenously impose that there is 1 breakp
 art-own-metr-1105-anthropic-rd-acceleration	spaced	more accurate. if anthropic models are less benchmark-optimized compared to other models, this could mean the his
+art-own-metr-1105-anthropic-rd-acceleration	spaced	new internal models make a permanent slope change look more plausible than a one-time jump at mythos preview. prior anthropic system cards have posited the hypothesis that there was a one-time jump in capabil
 art-own-metr-1105-anthropic-rd-acceleration	spaced	signs of life for fully autonomous contributions in some parts of the pipeline. in addition to the uplift of huma
 art-own-metr-1105-anthropic-rd-acceleration	spaced	"we understand that ai is not yet able to make highly significant and fully autonomous contributions to the most important parts of the model training process. however, researchers described significant ""signs of life"" implying such contributions could occur soon, although with substantial variation depending on the"
 art-own-metr-1105-anthropic-rd-acceleration	spaced	they received an offer and declined it. this team member also had equity in a competitor as an ex-employee. as such, we required that all 
@@ -433,6 +453,7 @@ art-own-metr-1105-anthropic-rd-acceleration	spaced	"we understand that ai is not
 art-own-metr-1105-anthropic-rd-acceleration	spaced	"signs of life,"" discussed below. it is possible that automation is close, and leads to very rapid acceleration on"
 art-own-metr-1105-anthropic-rd-acceleration	spaced	only accounts for uncertainty in the aeci scores for each model, and does not include sampling uncertainty over which models are included in the fit. we estimate a learned breakpoint in the trend, though we exogenously impose that there is 1 breakp
 art-own-metr-1105-anthropic-rd-acceleration	spaced	more accurate. if anthropic models are less benchmark-optimized compared to other models, this could mean the his
+art-own-metr-1105-anthropic-rd-acceleration	spaced	new internal models make a permanent slope change look more plausible than a one-time jump at mythos preview. prior anthropic system cards have posited the hypothesis that there was a one-time jump in capabil
 art-own-metr-1105-anthropic-rd-acceleration	spaced	signs of life for fully autonomous contributions in some parts of the pipeline. in addition to the uplift of huma
 art-own-metr-1105-anthropic-rd-acceleration	spaced	"we understand that ai is not yet able to make highly significant and fully autonomous contributions to the most important parts of the model training process. however, researchers described significant ""signs of life"" implying such contributions could occur soon, although with substantial variation depending on the"
 art-own-metr-1105-anthropic-rd-acceleration	spaced	they received an offer and declined it. this team member also had equity in a competitor as an ex-employee. as such, we required that all 

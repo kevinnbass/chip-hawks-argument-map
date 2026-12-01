@@ -38,12 +38,14 @@ adj-convert-92	https://cset.georgetown.edu/publication/artificial-intelligence-i
 adj-convert-94	https://hacks.mozilla.org/2026/05/behind-the-scenes-hardening-firefox/
 adj-data-epoch-benchmarked	https://epoch.ai/data/benchmarked_models.csv
 adj-data-iaps-osgap	https://raw.githubusercontent.com/IAPS-AI/Open-Source-Gap/main/data.json
+adj-data-iaps-osgap-repo	https://github.com/IAPS-AI/Open-Source-Gap
 adj-events-12	https://eastasiaforum.org/2026/09/09/chinas-ai-models-arent-proof-that-us-chip-controls-have-failed/
 adj-forced-169	https://www.congress.gov/119/meeting/house/118428/documents/HHRG-119-ZS00-20250625-QFR001.pdf
 adj-gapdata-102	https://www.ecb.europa.eu/press/financial-stability-publications/fsr/special/html/ecb.fsrart202611_02~8cca80a3c3.en.html
 adj-gapdata-209	https://investinchina.chinaservicesinfo.com/s/202610/10/WS6ac9f849498e36855034089a/china-narrowing-ai-gap-with-us.html
 adj-gapdata-25	https://hai.stanford.edu/assets/files/ai_index_report_2026_chapter_2_technical.pdf
 adj-gapdata-314	https://arxiv.org/html/2611.21315v1
+adj-gapdata-79	https://artificialanalysis.ai/leaderboards/models
 adj-holdbackc-133	https://storage.googleapis.com/deepmind-media/gemini/gemini_4_neon_safety_report.pdf
 adj-holdbackc-164	https://safeguards.anthropic.com/2026/automated-red-teaming/
 adj-labcrunch-7	https://finance.sina.cn/2026-01-10/detail-inhfvxam8602067.d.html?wm=3049_0015

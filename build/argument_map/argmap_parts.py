@@ -126,8 +126,41 @@ def aa_fit():
     since = [((d - d0).days, v) for d, v in pts if d >= R1_DAY]
     loo = [_slope(since[:i] + since[i + 1:]) for i in range(len(since))]
     lo, hi = min(pts, key=lambda p: p[1]), max(pts, key=lambda p: p[1])
-    return dict(slope=round(_slope(since), 2), loo=(round(min(loo), 1), round(max(loo), 1)), mean=round(sum(v for _, v in since) / len(since), 1),
+    return dict(slope=round(_slope(since), 2), slope_first=round(_slope([((d - d0).days, v) for d, v in pts]), 2), loo=(round(min(loo), 1), round(max(loo), 1)), mean=round(sum(v for _, v in since) / len(since), 1),
                 n=len(since), first=pts[0][0], last=pts[-1][0], low=lo, high=hi)
+
+
+def arena_2024():
+    """LMArena's fitted slopes from January 2024, months a year, one per way (the monthly values of recount a, on which the
+    agreed series rests); premise 1 prints that two widen and one narrows."""
+    d0 = datetime.date(2023, 1, 1)
+    ag = list(csv.DictReader(open(LAGDIR / 'fig07_yardsticks/agreed_series.tsv', encoding='utf-8'), delimiter='\t'))
+    return {w: round(_slope([((datetime.date.fromisoformat(r['as_of']) - d0).days, float(r['lag_months_recount_a'])) for r in ag
+                             if r['series'] == w and r['as_of'] >= '2024-01-01']), 1) for w in ARENA_WAYS}
+
+
+def score_gap():
+    """Epoch AI's file: the best American and the best Chinese score (premise 1's card and the yardsticks note print the gap)."""
+    rd = [r for r in csv.DictReader(io.StringIO(EPOCH.read_text(encoding='utf-8', errors='replace'))) if r.get('eci')]
+    best = lambda c: max(float(r['eci']) for r in rd if r['Country (of organization)'] == c)
+    return best('United States of America'), best('China')
+
+
+def china_ahead():
+    """Months of 2025 in which China is level or ahead (a lag of zero or less) in each of the two later copies of Artificial
+    Analysis's history, recounted without its estimated scores (data/fig07_yardsticks/level_months.tsv, both recounts)."""
+    rows = list(csv.DictReader(open(LAGDIR / 'fig07_yardsticks/level_months.tsv', encoding='utf-8'), delimiter='\t'))
+    out = {}
+    for r in rows:
+        assert r['lag_recount_a'] == r['lag_recount_b'], r
+        if r['as_of'][:4] == '2025' and float(r['lag_recount_a']) <= 0: out[r['copy']] = out.get(r['copy'], 0) + 1
+    return out
+
+
+def tally_gap():
+    """{date: America's AI computing as a multiple of China's}, the tally rows of gap_history.tsv."""
+    rows = csv.DictReader(open(HERE / 'gap_history.tsv', encoding='utf-8'), delimiter='\t')
+    return {r['date']: float(r['us_over_china']) for r in rows if r['measure'] == 'tally'}
 
 
 def labs_slope(refs, problems, sq):
@@ -346,7 +379,7 @@ WHO = [  # who, when, link(s), how, words with their reference
      'which its model leaves out, "a key limitation" {{e58}}; of the lead its policies would add: "These gains will compound, and even a '
      'few months of added lead could be highly meaningful by the end of 2027" {{am11}}.'),
     ("Google DeepMind, in its own report", "October 2026", "1", "Says the opposite, for its own lab",
-     'There is "currently no significant end-to-end acceleration of AI R&D, AI-driven or otherwise" {{g30}}.'),
+     'There is "currently no significant end-to-end acceleration of AI R&D, AI-driven or otherwise", though "some components of AI R&D are being automated" {{g30}}.'),
     ("Onni Aarne, in The Substrate", "February 2026", "4", "Asserts as possible",
      'Feedback loops that favour incumbents "may create first-mover advantages strong enough to make an early lead from chip controls nearly unassailable" {{h56}}.'),
     ("Oren Cass, to a House committee", "January 2026", "Another route", "Asserts",
@@ -363,8 +396,8 @@ WHO = [  # who, when, link(s), how, words with their reference
      'He helped write some of the chip controls and says: "I do some advising for Anthropic and other cyber and AI companies" {{e66}}.'),
     ("A congressional commission", "November 2026", "4", "Says time, not permanence",
      'The controls\' "value is primarily in buying time rather than permanently preventing Chinese technological progress" {{j29}}.'),
-    ("RAND", "February 2026", "4", "Says feedback matters more than months",
-     'In its simulations the length of a head start "mainly affects severity, not regime incidence" {{j24}}.'),
+    ("RAND", "February 2026", "4", "Says months change how far a lead grows more than whether it lasts",
+     'In its simulations the length of a head start "mainly affects severity, not regime incidence": how far a lead grows, not how often it lasts {{j24}}.'),
     ("China's cybersecurity standards committee (TC260), guided by the internet regulator", "September 2026", "1", "States the same premise",
      'AI "has demonstrated a self-accelerating trend of model and algorithm autonomous learning, optimization, and recursive self-improvement" {{i57}}.'),
     ("Three writers in China's Economic Observer", "Undated", "2", "State it from the other side",
