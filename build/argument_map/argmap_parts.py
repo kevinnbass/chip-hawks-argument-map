@@ -86,6 +86,9 @@ EPOCH_WAYS = ('first threshold', 'CI overlap', 'nearest score', 'linear crossing
 ARENA_WAYS = ('lmarena_as_published', 'lmarena_release_dates', 'lmarena_same_board')
 
 
+LEVEL = 0.1                                  # one standard for every record (version 14): a fitted slope within 0.1 months a year of zero is level
+
+
 def _slope(pts):
     n = len(pts); mx = sum(x for x, _ in pts) / n; my = sum(y for _, y in pts) / n
     return sum((x - mx) * (y - my) for x, y in pts) / sum((x - mx) ** 2 for x, _ in pts) * 365.25
@@ -125,6 +128,34 @@ def epoch_starts():
     return out
 
 
+def epoch_signs():
+    """Epoch AI's index: {start: (ways that widen, are level, narrow)}, of six, from R1's day and from the first of each month from
+    October 2024 to January 2026."""
+    ep = _epoch_ways(); out = {}
+    for s in sorted([R1_DAY] + _months((2024, 10), (2026, 1))):
+        v = [_fit(p, s) for p in ep.values()]
+        out[s.isoformat()] = (sum(x > LEVEL for x in v), sum(abs(x) <= LEVEL for x in v), sum(x < -LEVEL for x in v))
+    return out
+
+
+def epoch_points():
+    """Epoch AI's index: the gap between the two countries' best scores the day before R1, on R1's day and on Nov 26, 2026."""
+    gap = {r['as_of']: float(r['eci_gap']) for r in csv.DictReader(open(LAGDIR / 'fig06_lag/recount_1/lag_daily.tsv', encoding='utf-8'), delimiter='\t')
+           if r['definition'] == 'first threshold'}
+    return gap['2025-01-19'], gap['2025-01-20'], gap['2026-11-26']
+
+
+def epoch_same_dates():
+    """Epoch AI's lag on the dates on which the chart draws the Progress Index (the first of each month from July 2024, and Nov 26,
+    2026): how many, and their mean to 0.1 (recount a; recount b gives the same to 0.1)."""
+    days = [d.isoformat() for d in _months((2024, 7), (2026, 11))] + ['2026-11-26']; out = set()
+    rows = [r for r in _agreed() if r['series'] == 'epoch' and r['as_of'] in days]
+    for col in ('lag_months_recount_a', 'lag_months_recount_b'):
+        v = [float(r[col]) for r in rows]; out.add((len(v), round(sum(v) / len(v), 1)))
+    assert len(out) == 1, out
+    return out.pop()
+
+
 def epoch_swing():
     """Epoch AI's index by this page's rule: the highest lag, the lowest after it, and the last."""
     p = _epoch_ways()['first threshold']; hi = max(p, key=lambda q: q[1])
@@ -136,6 +167,49 @@ def arena_starts():
     ag = list(csv.DictReader(open(LAGDIR / 'fig07_yardsticks/agreed_series.tsv', encoding='utf-8'), delimiter='\t'))
     ser = {w: [(datetime.date.fromisoformat(r['as_of']), float(r['lag_months_recount_a'])) for r in ag if r['series'] == w] for w in ARENA_WAYS}
     return min(_fit(p, s) for p in ser.values() for s in _months((2024, 10), (2026, 1)))
+
+
+def arena_2026_second():
+    """LMArena, the second recount: the lowest and highest slope from January 2026 across the three ways (the first recount's
+    are in lag_fits; the two differ on five readings of one way)."""
+    ag = list(csv.DictReader(open(LAGDIR / 'fig07_yardsticks/agreed_series.tsv', encoding='utf-8'), delimiter='\t'))
+    v = [_fit([(datetime.date.fromisoformat(r['as_of']), float(r['lag_months_recount_b'])) for r in ag if r['series'] == w],
+              datetime.date(2026, 1, 1)) for w in ARENA_WAYS]
+    return min(v), max(v)
+
+
+def over_year_months():
+    """The months (year-month of each monthly reading) in which both recounts put the lag over 12 months: Epoch AI's index, LMArena by
+    release dates, LMArena as published, LMArena on one leaderboard, and for the July 10, 2026 copy of Artificial Analysis's history with its
+    estimated scores: first, last, how many, and the highest, to 0.1."""
+    ag = _agreed(); both = lambda r: min(float(r['lag_months_recount_a']), float(r['lag_months_recount_b']))
+    months = lambda s: [r['as_of'][:7] for r in ag if r['series'] == s and both(r) > 12]
+    x = [(r['as_of'][:7], both(r)) for r in ag if r['series'] == 'aa_20260710_all' and both(r) > 12]
+    return (months('epoch'), months('lmarena_release_dates'), months('lmarena_as_published'), months('lmarena_same_board'),
+            (x[0][0], x[-1][0], len(x), round(max(v for _, v in x), 1)))
+
+
+def aa_start_slopes():
+    """Artificial Analysis's archived leaderboard: {start: slope} from the first of each month from October 2024 to December 2025 (the
+    latest start that leaves six copies)."""
+    ag = list(csv.DictReader(open(LAGDIR / 'aa_archive/agreed_series.tsv', encoding='utf-8'), delimiter='\t'))
+    pts = [(datetime.date.fromisoformat(r['day']), float(r['lag_second'])) for r in ag]
+    starts = _months((2024, 10), (2025, 12))
+    assert all(sum(d >= s for d, _ in pts) >= 6 for s in starts), 'a start leaves fewer than six copies'
+    return {s.isoformat(): _fit(pts, s) for s in starts}
+
+
+def archive_shifts():
+    """The three places where one model's score moves sharply between one archived copy and the next (the model as the Chinese best or
+    the match in both): DeepSeek R1, Qwen3 235B A22B 2507 (Reasoning) and GPT-5 (high), each (before, after) to 0.1."""
+    ag = list(csv.DictReader(open(LAGDIR / 'aa_archive/agreed_series.tsv', encoding='utf-8'), delimiter='\t'))
+    def score(name, day):
+        r = [r for r in ag if r['day'] == day][0]
+        assert name in (r['china_model'], r['match_model']), (name, r)
+        return float(r['china_score'] if r['china_model'] == name else r['match_score'])
+    pairs = (('DeepSeek R1', '2025-02-10', '2025-03-14'), ('Qwen3 235B A22B 2507 (Reasoning)', '2025-08-14', '2025-09-15'),
+             ('GPT-5 (high)', '2025-12-15', '2026-01-13'))
+    return tuple((float(f'{score(n, a) + 1e-9:.1f}'), float(f'{score(n, b) + 1e-9:.1f}')) for n, a, b in pairs)
 
 
 def aa_starts():
@@ -177,13 +251,61 @@ def progress_fit():
     since = [v for d, v in own if d >= R1_DAY]; lone = [r['day'] for r in ft if r['china_model'] == ft[0]['china_model']]
     early = [p for p in ser.values() if p[0][0] <= datetime.date(2024, 1, 1)]
     return dict(r1=rng(R1_DAY), own=_fit(own, R1_DAY), y2026=rng(datetime.date(2026, 1, 1)),
-                to_2025=rng(datetime.date(2024, 10, 1), datetime.date(2025, 12, 31)),
                 starts_max=max(_fit(p, s) for p in ser.values() for s in _months((2024, 10), (2026, 1))),
                 without=(min(wo), max(wo)), own_without=val(without, 'first_threshold'), jump=us['o1-preview'][1] - prev[1],
                 mean=sum(since) / len(since), last=own[-1][1], low=min(v for _, v in own), high=max(v for _, v in own),
                 over_year_to=max(d for d, v in own if v > 12).isoformat(), lone=(ft[0]['china_model'], lone[-1]),
                 from_2024=(min(_fit(p, datetime.date(2024, 1, 1)) for p in early), max(_fit(p, datetime.date(2024, 1, 1)) for p in early)),
+                from_june=rng(datetime.date(2024, 6, 7)), today_model=ft[-1]['china_model'],
+                today_released=datetime.date.fromisoformat(ft[-1]['china_date']).strftime('%b %-d'),
                 n_2024=len(early), gap_r1=val('score gap in points, 2025-01-20', '-'), gap_now=val('score gap in points, 2026-11-26', '-'))
+
+
+def points_gaps():
+    """The Progress Index: the gap between the two countries' best scores the day before R1, on R1's day and on Nov 26, 2026. The two
+    counts' gaps are in sensitivity.tsv; the day before's is the American best of R1's day less China's best that day, because neither
+    count has an American model released on R1's day."""
+    pg = progress_fit()
+    rows = csv.DictReader(open(LAGDIR / 'aa_progress/agreed_series.tsv', encoding='utf-8'), delimiter='\t')
+    cn = {r['day']: float(r['china_score']) for r in rows if r['way'] == 'first_threshold' and r['day'] in ('2025-01-19', '2025-01-20')}
+    return pg['gap_r1'] + cn['2025-01-20'] - cn['2025-01-19'], pg['gap_r1'], pg['gap_now']
+
+
+def progress_over_year():
+    """{way: (the last day the Progress Index's lag is over 12 months, China's best model that day)}."""
+    out = {}
+    for r in csv.DictReader(open(LAGDIR / 'aa_progress/agreed_series.tsv', encoding='utf-8'), delimiter='\t'):
+        if r['lag_months_second'] and float(r['lag_months_second']) > 12: out[r['way']] = max(out.get(r['way'], ('', '')), (r['day'], r['china_model']))
+    return dict(sorted(out.items()))
+
+
+def one_model():
+    """One model left out at a time (Dec 1 UTC): on Epoch AI's index (its record models, five of the six ways: the sixth follows a tracker's
+    own dates), LMArena (each model that led or was the match on a board; three ways, the second recount's dates), the Progress Index
+    (its record models, five ways) and the archived leaderboard (each model that led or was the match in a copy). Every fit by two
+    independent counts (data/record_tests/agreed_loo.tsv), which must agree. (lowest, highest) since R1's day, and where a left-out
+    model turns a fit's sign from a month start."""
+    rows = list(csv.DictReader(open(LAGDIR / 'record_tests/agreed_loo.tsv', encoding='utf-8'), delimiter='\t'))
+    assert len(rows) == 10728 and all(abs(float(r['slope_first']) - float(r['slope_second'])) <= 0.002 for r in rows), 'the two counts differ'
+    val = {(r['record'], r['left_out'], r['way'], r['start']): float(r['slope_second']) for r in rows}
+    assert len({(r['record'], r['left_out'], r['country'], r['way'], r['start']) for r in rows}) == len(rows), 'a repeated row'
+    r1 = R1_DAY.isoformat()
+    span = lambda rec, way=None: (lambda v: (min(v), max(v)))(
+        [x for (a, m, w, s), x in val.items() if a == rec and m != 'none' and s == r1 and way in (None, w)])
+    turned = [(a, m, w, s, x) for (a, m, w, s), x in val.items() if m != 'none' and s != r1 and x * val[(a, 'none', w, s)] < 0]
+    def turns(rec):
+        out = {}
+        for a, m, w, s, _ in turned:
+            if a == rec: out.setdefault(m, {}).setdefault(w, []).append(s)
+        return {m: {w: sorted(v) for w, v in ws.items()} for m, ws in out.items()}
+    ep = [(s, x) for (a, m, w, s), x in val.items() if a == 'epoch' and m != 'none']
+    return dict(epoch=span('epoch'), epoch_own=span('epoch', 'first threshold'), arena=span('lmarena'), progress=span('progress'),
+                progress_own=span('progress', 'first_threshold'), archive=span('archive'),
+                arena_turns=turns('lmarena'), progress_turns=turns('progress'),
+                arena_low=min(x for a, *_, x in turned if a == 'lmarena'), progress_high=max(x for a, *_, x in turned if a == 'progress'),
+                n_progress=sum(a == 'progress' and m == 'none' and s != r1 for a, m, w, s in val),
+                epoch_turned_starts=sorted({s for a, m, w, s, _ in turned if a == 'epoch'}),
+                epoch_low_by_start={s: min(x for q, x in ep if q == s) for s, _ in ep})
 
 
 def progress_drawn():

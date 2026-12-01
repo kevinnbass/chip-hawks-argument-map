@@ -28,5 +28,5 @@ fact, saved copy and address); on these inputs both come out unchanged, so `git 
   for the cut check the 100 characters after each place a quotation stands). Many sources are press pages that are not ours to
   publish whole.
 - Two figures of the project's series, embedded as built (`build/built/`); the map's own copy of the yardsticks chart, which adds
-  Artificial Analysis's archived pages and its Progress Index (`build/argument_map/built/`); and the recounts of the model lag and the chip tally,
-  which other scripts of the project computed.
+  Artificial Analysis's archived pages and its Progress Index (`build/argument_map/built/`); the recounts of the model lag and the two counts of its direction
+  with one model left out (`build/data/`); and the chip tally. Other scripts of the project computed them.
