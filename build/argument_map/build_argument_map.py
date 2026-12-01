@@ -58,8 +58,8 @@ CLOSE = dict(
     status="Close behind, by months; wider since early 2025 on two of three records",
     note="About seven months on Epoch AI's index today, up from about one, by this page's rule, when DeepSeek's R1 came out in "
          "January 2025 (Epoch AI's own count never went under four); flat on that index since January 2026, and still widening on "
-         "LMArena's. On Artificial Analysis's own leaderboard, as the Internet Archive saved it, the lag has held level since then, at "
-         "about 3.7 months. As a share of the score, two measures put the gap at about 3%.",
+         "LMArena's. On Artificial Analysis's own leaderboard, as the Internet Archive saved it, the lag held level from January 2025 "
+         "to June 2026, at about 3.7 months. Fitted from January 2024, the lag on Epoch AI's index narrows instead. As a share of the score, two measures put the gap at about 3%.",
     own=[
         'The same paper credits their closeness to "their talent, their knack for exploiting loopholes around these export controls, and their large-scale distillation attacks" {{zs401}}, and names "two workarounds": chips smuggled or rented abroad, and copying of American models. It puts the American lead at "at least several months", estimates that "are necessarily uncertain" {{zs401}}. China\'s commerce ministry, answering an American security advisory of September 2026, called the charge of "industrial-scale" copying "groundless and legally unsound" {{i25}}; link 3 sets out the evidence.',
         'Its second scenario, if America does not act: "AI firms in China have quickly taken advantage—catching up to the frontier and even overtaking America" {{zs401}}; told in full, that scenario has China\'s models "only a few months behind US models" {{e03}}. Its aim is a lead of 12 to 24 months by 2028 {{j75}}; today\'s seven months lies between the two. The window to lock in that lead "will not necessarily remain open for long" {{j75}}. Of computing today, by contrast, it says "the compute gap appears to be widening" {{zs401}}.',
@@ -74,7 +74,7 @@ CLOSE = dict(
         'On the four yardsticks this project recounted, none shows a lag of years, and none shows China level for long: DeepSeek\'s R1 '
         'led LMArena\'s leaderboard for about five weeks in 2025 {{s17}}.',
         'These lags compare released models. METR, given four American labs\' internal models, estimated for early 2026 "that the '
-        'gap between the internally deployed frontier and the public frontier trend is approximately 66 days" {{i63}}. And on its '
+        'gap between the internally deployed frontier and the public frontier trend is approximately 66 days", a number it deliberately noised and drew from few models {{i63}}. And on its '
         'own tests, some not public, the American government\'s AI evaluation centre found DeepSeek V4 Pro like an American model '
         'released about 8 months before it, where DeepSeek\'s own figures put it about 2 months behind {{c13}}.',
         'Since DeepSeek\'s R1 came out on Jan 20, 2025, the day of the lowest lag on Epoch AI\'s index by this page\'s rule, two of '
@@ -87,9 +87,9 @@ CLOSE = dict(
         '+0.2 leaving out any one copy) {{am22}}. Fitted from January 2024, '
         'so taking in the high of June 2024, the lag on Epoch AI\'s index narrows instead, by 0.5 to 2.5 months a year {{s39}}: the direction '
         'turns on where the fit starts.',
-        'One tracker, the Frontier Clock, finds that, "while noisy, the US-China gap has grown by around 2.4 months per year", with a range from narrowing by 2.0 to widening by 3.3 a year that counts only the uncertainty from the choice of benchmarks, and none that narrows once its most uncertain months are left out; it "looks roughly flat from January 2026 onwards", and it notes that a month behind today is a bigger gap in capability than a month behind a year ago {{c12}}. No Chinese model has yet matched Anthropic\'s release of June 9, 2026 on the Institute for AI Policy and Strategy\'s statistical test {{i80}}, though on Epoch AI\'s index China\'s best, Moonshot\'s Kimi K3.1 Pro, scores within that model\'s range {{h44}} and at or above 19 of the 34 American models released after June 9 that the file scores {{am14}}; two outside audits question its scores on single benchmarks {{i49 i50}}.',
+        'One tracker, the Frontier Clock, finds that, "while noisy, the US-China gap has grown by around 2.4 months per year", with a range from narrowing by 2.0 to widening by 3.3 a year that counts only the uncertainty from the choice of benchmarks, and none that narrows once its most uncertain months are left out; it "looks roughly flat from January 2026 onwards", and it notes that a month behind today is a bigger gap in capability than a month behind a year ago {{c12}}. No Chinese model has yet matched Anthropic\'s release of June 9, 2026 on the Institute for AI Policy and Strategy\'s statistical test {{i80}}, though on Epoch AI\'s index the ranges of China\'s best, Moonshot\'s Kimi K3.1 Pro, and of that model overlap {{h44}}, and Kimi K3.1 Pro scores at or above 19 of the 34 American models released after June 9 that the file scores {{am14}}; two outside audits question its scores on single benchmarks {{i49 i50}}.',
     ],
-    open=['How many of those months the controls bought is not measured: the models China would have built without them "can\'t be observed directly", writes Erich Grunewald of the Institute for AI Policy and Strategy {{c71}}. Anthropic asserts that without the controls China "would have had all the ingredients to develop AI at par or superior to America\'s" {{zs401}}; no study found ties a change in the lag to a control.'],
+    open=['How many of those months the controls bought is not measured: the models China would have built without them "can\'t be observed directly", writes Erich Grunewald of the Institute for AI Policy and Strategy, who sees "plausible theoretical and empirical reasons to believe" they would be better {{c71}}. Anthropic asserts that without the controls China "would have had all the ingredients to develop AI at par or superior to America\'s" {{zs401}}; no study found ties a change in the lag to a control.'],
 )
 ARRIVES = dict(
     pid='pb', claim="Transformative AI arrives by about 2028",
@@ -139,8 +139,8 @@ LINKS = [
          quote='"As frontier models increasingly conduct AI R&D themselves, that loop will tighten further, and frontier models will help build their own successors." {{e01}}',
          by="Anthropic, May 14, 2026",
          status="Likely at one lab; AI's share a guess",
-         note="At Anthropic about 1.4 to 1.9 times its earlier rate by METR's fits, which outside readers take as mainly a one-time "
-              "step. Across the field the public data do not settle it.",
+         note="At Anthropic about 1.4 to 1.9 times its earlier rate by METR's fits. One outside study reads it as a one-time step; "
+              "Anthropic's newest refits favour a lasting change of slope, depending on which of its models are counted. Across the field the public data do not settle it.",
          own=[
              'Dario Amodei, its chief executive, January 2026: AI "is already substantially accelerating the rate of our progress in building the next generation of AI systems"; "This loop has already started" {{am15}}.',
              'May 14, 2026: "With the supply of compute expanding rapidly, and with AI being used increasingly to augment the training of new AI models, we\'re entering a period of great acceleration in AI capabilities" {{e01}}.',
@@ -361,9 +361,9 @@ LAG_FIG = ("The chip gap grew from about four to seven times in eighteen months.
            "scores within one point as the same {{c02}}. The chip tally counts arrivals since January 2022, not earlier stock, and "
            "allocates rather than counts {{s04 s05}}; one analyst puts computing rented abroad at a third of what China's companies can "
            "use to train the largest models {{a11}}. A lag widening since early 2025 on this index beside a widening chip gap is "
-           "consistent with the chain (on Artificial Analysis's own leaderboard, as archived, the lag has held level since then "
+           "consistent with the chain (on Artificial Analysis's own leaderboard, as archived, the lag held level from then to June 2026 "
            "{{am22}}), but does not show that one drove the other or test whether a later speed-up would compound, and what China's models "
-           "would be without the controls \"can't be observed directly\" {{c71}}.")
+           "would be without the controls \"can't be observed directly\", though the analyst who says so argues they would be better {{c71}}.")
 HIST_FIG = ("In known AI clusters America and China ran close from late 2019 to early 2022. By the end of 2024 America had about four to "
             "five times China's computing",
             "America's AI computing as a multiple of China's (1 is even), by two measures. Black: the GPU clusters Epoch AI found in "
@@ -382,7 +382,7 @@ GAP_FIG = ("China's best model trails by months on each of the four general yard
            "highest; 3.0 to 8.6 on SuperCLUE's tables of 2023; on Artificial Analysis's, 2.1 to 4.5 on six days of 2026 and 2.2 to "
            "7.1 on its own pages as the Internet Archive saved them each month from October 2024.",
            "This project's two recounts {{s17}}. The rule compares released models; METR estimated for early 2026 that the internally "
-           "deployed frontier runs about 66 days ahead of the public trend {{i63}}. In score, two other measures put the American lead "
+           "deployed frontier runs about 66 days ahead of the public trend, a number it deliberately noised and drew from few models {{i63}}. In score, two other measures put the American lead "
            "at about 3% {{c17 m24}}, and one tracker notes that a month behind today is a bigger gap in capability than a month behind a "
            "year ago {{c12}}. How many of those months the controls bought is not measured, and no study found ties a change in the "
            "lag to a control. The dotted line of small filled squares: Artificial Analysis's own page as the Internet Archive saved it "

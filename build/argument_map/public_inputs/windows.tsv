@@ -51,6 +51,7 @@ adj-convert-70	squash	mainlyaffectsseverity,notregimeincidence
 adj-convert-92	squash	somedecisiveadvantages
 adj-convert-92	squash	limitedbynon-ailimitations,bottlenecks,andadversarycountermeasures
 adj-events-12	squash	cantbeobserveddirectly
+adj-events-12	squash	plausibletheoreticalandempiricalreasonstobelieve
 adj-forced-169	squash	the2026-2027window
 adj-gapdata-102	squash	remainthedomainoffrontiermodelsfornow
 adj-gapdata-25	squash	haseffectivelyclosed
@@ -313,8 +314,8 @@ adj-convert-47	spaced	a narrower gap than the 6 to 10 months we measured through
 adj-convert-70	spaced	mainly affects severity, not regime incidence. as the head start period lengthens, the dea-100 share rises and the conditional probability of a d
 adj-convert-92	spaced	limited by non-ai limitations, bottlenecks, and adversary countermeasures. additionally, the degree of ai superiority may be too small and fleeting to provide many decisive 
 adj-convert-92	spaced	limited by non-ai limitations, bottlenecks, and adversary countermeasures. additionally, the degree of ai superiority may be too small and fleeting to provide many decisive 
-adj-events-12	spaced	can't be observed directly, there are plausible theoretical and empirical reasons to believe that chinese ai companies would h
-adj-events-12	spaced	can't be observed directly, there are plausible theoretical and empirical reasons to believe that chinese ai companies would h
+adj-events-12	spaced	can't be observed directly, there are plausible theoretical and empirical reasons to believe that chinese ai companies would have better models and greater capacity to serve users without us c
+adj-events-12	spaced	can't be observed directly, there are plausible theoretical and empirical reasons to believe that chinese ai companies would have better models and greater capacity to serve users without us c
 adj-forced-169	spaced	the 2026-2027 window when we expect very powerful ai systems to emerge. 4. deepseek's models, like r1, were trained usin
 adj-gapdata-102	spaced	remain the domain of frontier models for now. this gap is expected to narrow quickly as the next generation of frontier models further extends i
 adj-gapdata-102	spaced	remain the domain of frontier models for now. this gap is expected to narrow quickly as the next generation of frontier models further extends i
